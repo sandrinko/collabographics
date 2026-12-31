@@ -1,0 +1,1660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Storeys, three moments from a session — Alex Ivanov</title>
+<meta name="robots" content="noindex"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlN0b3JleXMgYXBwIHRpbGUiPjx0aXRsZT5TdG9yZXlzPC90aXRsZT48cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgcng9IjI2IiBmaWxsPSIjMkExMDM4Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAsIDYpIj48cGF0aCBmaWxsPSIjRkY5QTNDIiBkPSJNMTEuMDAsNDUuMDAgTDE1LjEwLDQ1LjAwIEwxNS4xMCwzNS4yMCBDMTUuMTAsMjEuODAgMjQuNTAsMTMuNjAgMzcuOTAsMTIuMDAgQzQyLjgwLDExLjQ1IDQzLjk1LDE4LjEwIDM5LjI1LDE5LjQ1IEMzNC45MCwyMC43NSAzMi4zNSwyMy4yMCAzMS40MCwyNi41MCBDMzkuNjUsMjYuNzUgNDMuOTAsMzEuNjAgNDMuOTAsMzguMjAgTDQzLjkwLDQ1LjAwIEw1Ni4xMCw0NS4wMCBMNTYuMTAsMzUuMjAgQzU2LjEwLDIxLjgwIDY1LjUwLDEzLjYwIDc4LjkwLDEyLjAwIEM4My44MCwxMS40NSA4NC45NSwxOC4xMCA4MC4yNSwxOS40NSBDNzUuOTAsMjAuNzUgNzMuMzUsMjMuMjAgNzIuNDAsMjYuNTAgQzgwLjY1LDI2Ljc1IDg0LjkwLDMxLjYwIDg0LjkwLDM4LjIwIEw4NC45MCw0NS4wMCBMODkuMDAsNDUuMDAgQTUsNSAwIDAsMSA5NC4wMCw1MC4wMCBMOTQuMDAsNjQuMDAgQTUsNSAwIDAsMSA4OS4wMCw2OS4wMCBMMTEuMDAsNjkuMDAgQTUsNSAwIDAsMSA2LjAwLDY0LjAwIEw2LjAwLDUwLjAwIEE1LDUgMCAwLDEgMTEuMDAsNDUuMDAgWiIvPjxyZWN0IHg9IjYiIHk9IjcyIiB3aWR0aD0iNTMiIGhlaWdodD0iMjQiIHJ4PSI1IiBmaWxsPSIjRkZGNEVBIi8+PHJlY3QgeD0iNjIiIHk9IjcyIiB3aWR0aD0iMzIiIGhlaWdodD0iMjQiIHJ4PSI1IiBmaWxsPSIjRTYyQTZFIi8+PC9nPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Lora:ital,wght@0,400..600;1,400..600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #F3F0E8;
+  --paper: #FFFEFB;
+  --ink: #181C20;
+  --ink-soft: #2E3640;
+  --plum: #2E1640;
+  --muted: #58616B;
+  --border: #DDD8CC;
+  --accent: #1B4DB1;
+  --font-ui: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-speech: "Lora", Georgia, "Times New Roman", serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 16px;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: #FFFEFB;
+  border-bottom: 1px solid #EAE3D7;
+  padding: 11px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--plum);
+}
+
+.brand-sub {
+  font-size: 16px;
+  font-weight: 500;
+  color: #5A6270;
+}
+
+.view-tabs {
+  display: inline-flex;
+  background: #F2EFE7;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 3px;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+
+.view-tab {
+  border: none;
+  background: transparent;
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 5px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.view-tab.is-active {
+  background: #FFFFFF;
+  color: var(--plum);
+  box-shadow: 0 1px 3px rgba(24, 28, 32, 0.08);
+}
+
+.shell {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 22px 20px 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.film-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.film-block.is-hidden {
+  display: none;
+}
+
+.film-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 0 4px;
+}
+
+.film-title {
+  margin: 0;
+  font-size: 16.5px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--plum);
+}
+
+.film-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ctrl-btn {
+  border: 1px solid var(--border);
+  background: #FFFFFF;
+  color: var(--ink-soft);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.ctrl-btn:hover {
+  border-color: #BFB8A8;
+  background: #FAF8F3;
+}
+
+.ctrl-btn.is-active {
+  background: #2E3640;
+  color: #FFFFFF;
+  border-color: #2E3640;
+}
+
+.ctrl-btn.play {
+  border-color: #C5D6F5;
+  background: #EFF5FF;
+  color: var(--accent);
+}
+
+.ctrl-btn.play:hover {
+  background: #E2ECFF;
+}
+
+.ctrl-btn.play.is-playing {
+  background: var(--accent);
+  color: #FFFFFF;
+  border-color: var(--accent);
+}
+
+/* Pure chromeless 16:9 film stage — the model is the interface */
+.stage-frame {
+  background-color: #EEF2F7;
+  background-image:
+    radial-gradient(rgba(71, 85, 105, 0.14) 0.9px, transparent 0.9px),
+    radial-gradient(circle at 38% 52%, rgba(255, 255, 255, 0.76) 0%, rgba(225, 233, 244, 0.60) 100%);
+  background-size: 18px 18px, 100% 100%;
+  border: 1.5px solid #D5DCE6;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(24, 28, 32, 0.07);
+  overflow: hidden;
+}
+
+.stage-frame.paper-stage {
+  background-color: #FCFBF8;
+  background-image:
+    radial-gradient(rgba(100, 116, 139, 0.12) 0.85px, transparent 0.85px),
+    radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.85) 0%, rgba(246, 242, 233, 0.72) 100%);
+  border-color: #E5DFD2;
+}
+
+.stage-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---- portfolio wrapper (matches the other collabographics.com/v/ pages) ---- */
+body{background:#F5F1EA}
+.pf{max-width:980px;margin:0 auto;padding:40px 24px 0;font-family:'IBM Plex Sans',sans-serif;color:#2D3A2E}
+.pf p.ref{margin:0 0 26px;font-size:14px;line-height:1.45;color:#5C625C}
+.pf p.ref b{font-family:'Space Grotesk',sans-serif;font-weight:600;color:#2D3A2E}
+.pf .head{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+.pf .head .brand-mark{width:40px;height:40px}
+.pf h1{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:30px;line-height:1.1;letter-spacing:-0.01em;margin:0;color:#2E1640}
+.pf p.lede{max-width:700px;margin:0;font-size:17px;line-height:1.55;color:#2D3A2E}
+.shell{padding-top:34px;gap:44px}
+.film-title{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:21px;letter-spacing:-0.01em;color:#2D3A2E}
+p.cap{max-width:700px;margin:4px 4px 0;font-family:'IBM Plex Sans',sans-serif;font-size:15.5px;line-height:1.55;color:#3F4A40}
+.foot{max-width:980px;margin:0 auto;padding:0 24px 56px;font-family:'IBM Plex Sans',sans-serif;font-size:13.5px;line-height:1.5;color:#5C625C}
+.foot p{margin:0 0 8px}
+.foot a{color:#8F6B12;text-decoration:none;border-bottom:1px solid rgba(143,107,18,.35)}
+</style>
+</head>
+<body>
+
+<div class="pf">
+<p class="ref">From the research portfolio of <b>Alex Ivanov, PhD</b> · page 10 · Storeys, 2026, Proof of concept</p>
+<div class="head"><span class="brand-mark">
+      <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" style="width:34px;height:34px;display:block;">
+        <rect x="0" y="0" width="120" height="120" rx="26" fill="#2A1038"/>
+        <g transform="translate(10, 6)">
+          <path fill="#FF9A3C" d="M11.00,45.00 L15.10,45.00 L15.10,35.20 C15.10,21.80 24.50,13.60 37.90,12.00 C42.80,11.45 43.95,18.10 39.25,19.45 C34.90,20.75 32.35,23.20 31.40,26.50 C39.65,26.75 43.90,31.60 43.90,38.20 L43.90,45.00 L56.10,45.00 L56.10,35.20 C56.10,21.80 65.50,13.60 78.90,12.00 C83.80,11.45 84.95,18.10 80.25,19.45 C75.90,20.75 73.35,23.20 72.40,26.50 C80.65,26.75 84.90,31.60 84.90,38.20 L84.90,45.00 L89.00,45.00 A5,5 0 0,1 94.00,50.00 L94.00,64.00 A5,5 0 0,1 89.00,69.00 L11.00,69.00 A5,5 0 0,1 6.00,64.00 L6.00,50.00 A5,5 0 0,1 11.00,45.00 Z"/>
+          <rect x="6" y="72" width="53" height="24" rx="5" fill="#FFF4EA"/>
+          <rect x="62" y="72" width="32" height="24" rx="5" fill="#E62A6E"/>
+        </g>
+      </svg>
+    </span><h1>Storeys</h1></div>
+<p class="lede">In a LEGO® Serious Play® workshop the bricks stay on the table, but the stories told about them fade. Storeys, a web app I am building with Claude and Gemini, keeps them in view. Below are three moments from a scripted session with a team of six.</p>
+</div>
+
+<main class="shell">
+
+  <section class="film-block" id="block-f3">
+    <div class="film-bar">
+      <h2 class="film-title">Stories</h2>
+      <div class="film-controls">
+        <button type="button" class="ctrl-btn play" id="f3-play">▶ Play</button>
+        <button type="button" class="ctrl-btn" id="f3-stateA">Told separately</button>
+        <button type="button" class="ctrl-btn is-active" id="f3-stateB">One week</button>
+      </div>
+    </div>
+    <div class="stage-frame paper-stage">
+      <svg id="svg-f3" class="stage-svg" viewBox="0 0 920 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three confirmed story arcs braiding onto one shared crunch week">
+        <g id="f3-layer"></g>
+      </svg>
+    </div>
+    <p class="cap">Three members tell what the crunch week was like for them. Storeys draws each story as an arc, from drained to charged, and its teller confirms it. Laid over the same week, two of the arcs meet at one night, which Marcus and Clara tell differently. Each numbered point opens the piece it belongs to.</p>
+  </section>
+
+  <section class="film-block" id="block-f2">
+    <div class="film-bar">
+      <h2 class="film-title">Shared understanding</h2>
+      <div class="film-controls">
+        <button type="button" class="ctrl-btn play" id="f2-play">▶ Play</button>
+        <button type="button" class="ctrl-btn" id="f2-stateA">Before retelling</button>
+        <button type="button" class="ctrl-btn is-active" id="f2-stateB">After retelling</button>
+      </div>
+    </div>
+    <div class="stage-frame">
+      <svg id="svg-f2" class="stage-svg" viewBox="0 0 920 510" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two meanings pulling apart on Clara's trophy">
+        <g id="f2-model-layer"></g>
+        <g id="f2-overlay-layer"></g>
+      </svg>
+    </div>
+    <p class="cap">Clara built the trophy to mean “what stops us”. When Marcus retells the shared story, it becomes “what saves us”. Storeys keeps both readings on the piece until Clara, who built it, has the last word.</p>
+  </section>
+
+  <section class="film-block" id="block-f1">
+    <div class="film-bar">
+      <h2 class="film-title">Commitment</h2>
+      <div class="film-controls">
+        <button type="button" class="ctrl-btn play" id="f1-play">▶ Play</button>
+        <button type="button" class="ctrl-btn" id="f1-stateA">Waiting</button>
+        <button type="button" class="ctrl-btn is-active" id="f1-stateB">Revealed</button>
+      </div>
+    </div>
+    <div class="stage-frame">
+      <svg id="svg-f1" class="stage-svg" viewBox="0 0 920 510" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The blind reveal attached just above the shared LEGO model">
+        <g id="f1-model-layer"></g>
+        <g id="f1-overlay-layer"></g>
+      </svg>
+    </div>
+    <p class="cap">Before the session closes, each member rates in private how far they stand behind the team’s principle. The ratings appear together, without names, so a low one is seen while there is still time to ask why.</p>
+  </section>
+
+</main>
+<div class="foot">
+<p>Research prototype. Not affiliated with or endorsed by the LEGO Group. LEGO® and Serious Play® are trademarks of the LEGO Group.</p>
+<p><a href="https://collabographics.com/">collabographics.com</a></p>
+</div>
+
+<script>
+// ==================== WALKTHROUGH 3D LEGO ENGINE ====================
+const TEAM = {
+  marcus: { name:'Marcus', col:'#1E3A5F', bg:'#F0F5FA' },
+  clara:  { name:'Clara',  col:'#3F6B38', bg:'#F2F7F1' },
+  tomas:  { name:'Tomas',  col:'#2A4F5A', bg:'#EFF5F7' },
+  hannah: { name:'Hannah', col:'#64748B', bg:'#F1F5F9' },
+  sofia:  { name:'Sofia',  col:'#A95C42', bg:'#FBF3EF' },
+  jonas:  { name:'Jonas',  col:'#C58F24', bg:'#FBF6EB' }
+};
+
+function shade(hex, f){
+  const n = parseInt(hex.slice(1), 16);
+  const r = Math.min(255, Math.max(0, Math.round(((n>>16)&255)*f)));
+  const g = Math.min(255, Math.max(0, Math.round(((n>>8)&255)*f)));
+  const b = Math.min(255, Math.max(0, Math.round((n&255)*f)));
+  return '#' + ((1<<24)|(r<<16)|(g<<8)|b).toString(16).slice(1);
+}
+
+function makeProj(cx, cy, S, yaw=0.58, pitch=0.52){
+  const cyw=Math.cos(yaw), syw=Math.sin(yaw), sp=Math.sin(pitch), cp=Math.cos(pitch);
+  return (x,y,z) => {
+    const rx = x*cyw - y*syw, ry = x*syw + y*cyw;
+    return { sx: cx + rx*S, sy: cy + (ry*sp - z*cp)*S, depth: ry*cp + z*sp };
+  };
+}
+
+function box(list,x,y,z,w,d,h,col,opts={}){
+  const op = opts.op ?? 1;
+  const nx = Math.max(1, Math.round(w)), ny = Math.max(1, Math.round(d));
+  const cw = w/nx, cd = d/ny;
+  for (let ix=0; ix<nx; ix++){
+    for (let iy=0; iy<ny; iy++){
+      const x0=x+ix*cw, x1=x0+cw, y0=y+iy*cd, y1=y0+cd, z0=z, z1=z+h;
+      const cmx=(x0+x1)/2, cmy=(y0+y1)/2;
+      list.push({k:'f',pts:[[x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]],fill:shade(col,1.06),stroke:shade(col,.72),op,c:[cmx,cmy,z1]});
+      if(iy===ny-1) list.push({k:'f',pts:[[x0,y1,z0],[x1,y1,z0],[x1,y1,z1],[x0,y1,z1]],fill:shade(col,.88),stroke:shade(col,.60),op,c:[cmx,y1,(z0+z1)/2]});
+      if(iy===0)    list.push({k:'f',pts:[[x1,y0,z0],[x0,y0,z0],[x0,y0,z1],[x1,y0,z1]],fill:shade(col,.82),stroke:shade(col,.60),op,c:[cmx,y0,(z0+z1)/2]});
+      if(ix===nx-1) list.push({k:'f',pts:[[x1,y0,z0],[x1,y1,z0],[x1,y1,z1],[x1,y0,z1]],fill:shade(col,.76),stroke:shade(col,.56),op,c:[x1,cmy,(z0+z1)/2]});
+      if(ix===0)    list.push({k:'f',pts:[[x0,y1,z0],[x0,y0,z0],[x0,y0,z1],[x0,y1,z1]],fill:shade(col,.93),stroke:shade(col,.60),op,c:[x0,cmy,(z0+z1)/2]});
+      if(!opts.noStuds) list.push({k:'stud',cx:cmx,cy:cmy,z:z1,r:.28,h:.18,col,op,c:[cmx,cmy,z1+.1]});
+    }
+  }
+}
+
+function cyl(list,cx,cy,z,r,h,col,opts={}){
+  list.push({k:'stud',cx,cy,z,r,h,col,op:opts.op??1,c:[cx,cy,z+h*.55]});
+}
+
+function polyCyl(list, cx, cy, z0, z1, r0, r1, col, N=12, strokeCol=null){
+  const st = strokeCol || shade(col, 0.62);
+  for (let i=0; i<N; i++){
+    const a0 = i*2*Math.PI/N, a1 = (i+1)*2*Math.PI/N;
+    const p0 = [cx+Math.cos(a0)*r0, cy+Math.sin(a0)*r0, z0];
+    const p1 = [cx+Math.cos(a1)*r0, cy+Math.sin(a1)*r0, z0];
+    const p2 = [cx+Math.cos(a1)*r1, cy+Math.sin(a1)*r1, z1];
+    const p3 = [cx+Math.cos(a0)*r1, cy+Math.sin(a0)*r1, z1];
+    const light = 0.90 + 0.16*Math.cos(a0 - 0.8);
+    list.push({k:'f', pts:[p0,p1,p2,p3], fill:shade(col,light), stroke:st, op:1, c:[cx+Math.cos((a0+a1)/2)*(r0+r1)/2, cy+Math.sin((a0+a1)/2)*(r0+r1)/2, (z0+z1)/2]});
+  }
+  const topPts = [];
+  for (let i=0; i<N; i++){ const a = i*2*Math.PI/N; topPts.push([cx+Math.cos(a)*r1, cy+Math.sin(a)*r1, z1]); }
+  list.push({k:'f', pts:topPts, fill:shade(col,1.08), stroke:st, op:1, c:[cx,cy,z1+.01]});
+}
+
+function limbTube(list, pA, pB, rA, rB, col, N=8){
+  const dx=pB[0]-pA[0], dy=pB[1]-pA[1], dz=pB[2]-pA[2];
+  let ux=-dy, uy=dx, uz=0;
+  if (Math.hypot(ux,uy)<1e-3){ ux=1; uy=0; }
+  const ul=Math.hypot(ux,uy,uz); ux/=ul; uy/=ul;
+  let vx=dy*uz-dz*uy, vy=dz*ux-dx*uz, vz=dx*uy-dy*ux;
+  const vl=Math.hypot(vx,vy,vz)||1; vx/=vl; vy/=vl; vz/=vl;
+  const st = shade(col, 0.58);
+  for (let i=0; i<N; i++){
+    const a0=i*2*Math.PI/N, a1=(i+1)*2*Math.PI/N;
+    const c0=Math.cos(a0), s0=Math.sin(a0), c1=Math.cos(a1), s1=Math.sin(a1);
+    const q0=[pA[0]+(ux*c0+vx*s0)*rA, pA[1]+(uy*c0+vy*s0)*rA, pA[2]+(uz*c0+vz*s0)*rA];
+    const q1=[pA[0]+(ux*c1+vx*s1)*rA, pA[1]+(uy*c1+vy*s1)*rA, pA[2]+(uz*c1+vz*s1)*rA];
+    const q2=[pB[0]+(ux*c1+vx*s1)*rB, pB[1]+(uy*c1+vy*s1)*rB, pB[2]+(uz*c1+vz*s1)*rB];
+    const q3=[pB[0]+(ux*c0+vx*s0)*rB, pB[1]+(uy*c0+vy*s0)*rB, pB[2]+(uz*c0+vz*s0)*rB];
+    list.push({k:'f', pts:[q0,q1,q2,q3], fill:shade(col, 0.92+0.12*c0), stroke:st, op:1,
+      c:[(q0[0]+q2[0])/2,(q0[1]+q2[1])/2,(q0[2]+q2[2])/2]});
+  }
+}
+
+function legoClawHand(list, hx, hy, hz, facing='y'){
+  const yCol = '#F5C400', st = '#A17C00';
+  polyCyl(list, hx, hy, hz-.04, hz+.08, .11, .11, yCol, 8, st);
+  const f = facing==='y' ? [0,1] : [1,0];
+  const s = facing==='y' ? [1,0] : [0,1];
+  for (const side of [-1, 1]){
+    const bx = hx + s[0]*side*0.11, by = hy + s[1]*side*0.11;
+    const tx = bx + f[0]*0.16, ty = by + f[1]*0.16;
+    limbTube(list, [bx,by,hz-.05], [tx,ty,hz-.09], 0.055, 0.048, yCol, 6);
+  }
+}
+
+function minifig(list, x, y, z, shirt, facing='y', opts={}){
+  const P = (u, v, dz) => facing === 'y' ? [x + u, y + v, z + dz] : [x + v, y - u, z + dz];
+  const quad = (p0,p1,p2,p3,col,f=1,st=null) => {
+    list.push({k:'f', pts:[p0,p1,p2,p3], fill:shade(col,f), stroke:st||shade(col,.58), op:1,
+      c:[(p0[0]+p1[0]+p2[0]+p3[0])/4, (p0[1]+p1[1]+p2[1]+p3[1])/4, (p0[2]+p1[2]+p2[2]+p3[2])/4]});
+  };
+  const boxLocal = (u0,u1,v0,v1,z0,z1,col) => {
+    const b00=P(u0,v0,z0), b10=P(u1,v0,z0), b11=P(u1,v1,z0), b01=P(u0,v1,z0);
+    const t00=P(u0,v0,z1), t10=P(u1,v0,z1), t11=P(u1,v1,z1), t01=P(u0,v1,z1);
+    quad(t00,t10,t11,t01,col,1.06);
+    quad(b01,b11,t11,t01,col,0.94);
+    quad(b10,b00,t00,t10,col,0.80);
+    quad(b10,b11,t11,t10,col,0.78);
+    quad(b01,b00,t00,t01,col,0.90);
+  };
+  const legCol = opts.pants || '#24303C';
+  const hairCol = opts.hair || '#2F2621';
+  const hairStyle = opts.hairStyle || 'swept';
+
+  for (const s of [-1, 1]){
+    const u0 = s < 0 ? -0.44 : 0.04, u1 = s < 0 ? -0.04 : 0.44;
+    boxLocal(u0, u1, -0.22, 0.34, 0.00, 0.22, legCol);
+    boxLocal(u0, u1, -0.22, 0.22, 0.22, 0.80, legCol);
+  }
+  boxLocal(-0.04, 0.04, -0.18, 0.18, 0.48, 0.82, legCol);
+  boxLocal(-0.45, 0.45, -0.22, 0.22, 0.80, 0.94, shade(legCol, 0.92));
+
+  const wB=0.46, wT=0.35, dH=0.22, zB=0.94, zT=1.84;
+  const B00=P(-wB,-dH,zB), B10=P(wB,-dH,zB), B11=P(wB,dH,zB), B01=P(-wB,dH,zB);
+  const T00=P(-wT,-dH*.92,zT), T10=P(wT,-dH*.92,zT), T11=P(wT,dH*.92,zT), T01=P(-wT,dH*.92,zT);
+  quad(T00,T10,T11,T01,shirt,1.08);
+  quad(B01,B11,T11,T01,shirt,0.96);
+  quad(B10,B00,T00,T10,shirt,0.80);
+  quad(B10,B11,T11,T10,shirt,0.76);
+  quad(B01,B00,T00,T01,shirt,0.90);
+  quad(P(-0.12,dH+.008,zT-.03), P(0.12,dH+.008,zT-.03), P(0.0,dH+.01,zT-.22), P(0.0,dH+.01,zT-.22), '#F5C400', 1, shade(shirt,.6));
+
+  for (const s of [-1, 1]){
+    const sh = P(s*0.42, 0.00, 1.72);
+    const el = P(s*0.56, 0.06, 1.38);
+    const wr = P(s*0.52, 0.24, 1.06);
+    limbTube(list, sh, el, 0.125, 0.115, shirt, 8);
+    limbTube(list, el, wr, 0.115, 0.105, shirt, 8);
+    const hc = P(s*0.51, 0.33, 0.98);
+    legoClawHand(list, hc[0], hc[1], hc[2], facing);
+  }
+
+  const neck = P(0,0,1.84);
+  polyCyl(list, neck[0], neck[1], z+1.84, z+1.93, 0.17, 0.17, '#E0B000', 10);
+  polyCyl(list, neck[0], neck[1], z+1.93, z+2.01, 0.23, 0.31, '#F5C400', 14);
+  polyCyl(list, neck[0], neck[1], z+2.01, z+2.39, 0.31, 0.31, '#F5C400', 14);
+  polyCyl(list, neck[0], neck[1], z+2.39, z+2.46, 0.31, 0.24, '#F5C400', 14);
+
+  for (const es of [-1, 1]){
+    const e0 = P(es*0.105 - 0.024, 0.318, 2.22), e1 = P(es*0.105 + 0.024, 0.318, 2.22);
+    const e2 = P(es*0.105 + 0.024, 0.318, 2.28), e3 = P(es*0.105 - 0.024, 0.318, 2.28);
+    quad(e0,e1,e2,e3,'#181C20',1,'#181C20');
+  }
+  const mL = P(-0.09, 0.316, 2.11), mM = P(0.0, 0.322, 2.085), mR = P(0.09, 0.316, 2.11);
+  list.push({k:'line', p0:mL, p1:mM, stroke:'#181C20', w:1.55, op:1, c:mM});
+  list.push({k:'line', p0:mM, p1:mR, stroke:'#181C20', w:1.55, op:1, c:mM});
+
+  polyCyl(list, neck[0], neck[1], z+2.36, z+2.52, 0.345, 0.33, hairCol, 14);
+  polyCyl(list, neck[0], neck[1], z+2.52, z+2.60, 0.33, 0.22, hairCol, 14);
+  boxLocal(-0.34, 0.34, -0.34, -0.08, 2.02, 2.42, hairCol);
+  boxLocal(-0.35, -0.25, -0.28, 0.10, 2.14, 2.42, hairCol);
+  boxLocal( 0.25,  0.35, -0.28, 0.10, 2.14, 2.42, hairCol);
+  if (hairStyle === 'bun'){
+    const bp = P(0, -0.36, 2.44);
+    polyCyl(list, bp[0], bp[1], bp[2], bp[2]+0.20, 0.17, 0.14, hairCol, 10);
+  }
+  if (opts.hand === 'wrench'){
+    const h0 = P(0.51, 0.35, 0.98), h1 = P(0.54, 0.78, 1.32);
+    limbTube(list, h0, h1, 0.045, 0.045, '#64748B', 6);
+    polyCyl(list, h1[0], h1[1], h1[2]-0.04, h1[2]+0.05, 0.12, 0.12, '#475569', 8);
+  }
+}
+
+function trophy(list,cx,cy,z){
+  cyl(list,cx,cy,z,.32,.18,'#D99B00');
+  cyl(list,cx,cy,z+.18,.13,.32,'#F5C400');
+  cyl(list,cx,cy,z+.50,.44,.52,'#FFD52E');
+  cyl(list,cx,cy,z+1.0,.32,.06,'#9C7000');
+}
+
+function flatWheel(list,cx,cy,z){
+  cyl(list,cx,cy,z,.68,.42,'#25292E');
+  cyl(list,cx,cy,z+.42,.38,.05,'#CFD5DC');
+}
+
+function uprightWheel(list,cx,cy,z){
+  const N=14, r=.65, w=.46;
+  for(let i=0;i<N;i++){
+    const a0=i*2*Math.PI/N, a1=(i+1)*2*Math.PI/N;
+    const p0=[cx-w/2,cy+Math.cos(a0)*r,z+Math.sin(a0)*r], p1=[cx-w/2,cy+Math.cos(a1)*r,z+Math.sin(a1)*r];
+    const p2=[cx+w/2,cy+Math.cos(a1)*r,z+Math.sin(a1)*r], p3=[cx+w/2,cy+Math.cos(a0)*r,z+Math.sin(a0)*r];
+    list.push({k:'f',pts:[p0,p1,p2,p3],fill:shade('#25292E',.88+.15*Math.sin(a0)),stroke:'#14171A',op:1,c:[cx,(p0[1]+p2[1])/2,(p0[2]+p2[2])/2]});
+  }
+  const hub=[];
+  for(let i=0;i<N;i++){ const a=i*2*Math.PI/N; hub.push([cx+w/2+.02,cy+Math.cos(a)*r*.52,z+Math.sin(a)*r*.52]); }
+  list.push({k:'f',pts:hub,fill:'#D2D7DD',stroke:'#8C969E',op:1,c:[cx+w/2+.03,cy,z]});
+}
+
+function legoShark(list,cx,cy,z){
+  const body='#2C5B78', belly='#F2F7FA', dark='#183447';
+  box(list,cx-.48,cy-.65,z+.18,.96,1.35,.58,body,{noStuds:true});
+  list.push({k:'f',pts:[[cx-.48,cy+.7,z+.76],[cx+.48,cy+.7,z+.76],[cx+.18,cy+1.65,z+.46],[cx-.18,cy+1.65,z+.46]],fill:shade(body,1.06),stroke:dark,op:1,c:[cx,cy+1.15,z+.62]});
+  list.push({k:'f',pts:[[cx-.48,cy+.7,z+.22],[cx-.18,cy+1.65,z+.46],[cx+.18,cy+1.65,z+.46],[cx+.48,cy+.7,z+.22]],fill:belly,stroke:'#9AA3AD',op:1,c:[cx,cy+1.1,z+.32]});
+  list.push({k:'f',pts:[[cx,cy+.35,z+.76],[cx,cy-.45,z+.76],[cx,cy-.28,z+1.52]],fill:shade(body,1.04),stroke:dark,op:1,c:[cx,cy-.05,z+1.15]});
+  list.push({k:'f',pts:[[cx-.48,cy+.35,z+.32],[cx-1.15,cy-.15,z+.22],[cx-.48,cy-.25,z+.32]],fill:shade(body,.92),stroke:dark,op:1,c:[cx-.78,cy+.05,z+.28]});
+  list.push({k:'f',pts:[[cx+.48,cy+.35,z+.32],[cx+1.15,cy-.15,z+.22],[cx+.48,cy-.25,z+.32]],fill:shade(body,.8),stroke:dark,op:1,c:[cx+.78,cy+.05,z+.28]});
+  list.push({k:'f',pts:[[cx-.38,cy-.65,z+.7],[cx+.38,cy-.65,z+.7],[cx+.12,cy-1.45,z+.52],[cx-.12,cy-1.45,z+.52]],fill:shade(body,.95),stroke:dark,op:1,c:[cx,cy-1.05,z+.6]});
+  list.push({k:'f',pts:[[cx,cy-1.35,z+.52],[cx,cy-1.95,z+1.18],[cx,cy-1.72,z+.52],[cx,cy-1.9,z+.08]],fill:shade(body,.9),stroke:dark,op:1,c:[cx,cy-1.7,z+.62]});
+}
+
+function legoClipStud(list, p, col='#334155'){
+  polyCyl(list, p[0], p[1], p[2]-0.16, p[2]+0.10, 0.25, 0.25, col, 10);
+  polyCyl(list, p[0], p[1], p[2]+0.10, p[2]+0.22, 0.16, 0.16, shade(col, 1.15), 8);
+}
+
+function legoRigidBar3D(list, pA, pB, col='#94A3B8', clipCol='#334155'){
+  legoClipStud(list, pA, clipCol);
+  legoClipStud(list, pB, clipCol);
+  limbTube(list, pA, pB, 0.095, 0.095, col, 8);
+  for (const t of [0.12, 0.88]){
+    const q0 = [pA[0]+(pB[0]-pA[0])*(t-0.025), pA[1]+(pB[1]-pA[1])*(t-0.025), pA[2]+(pB[2]-pA[2])*(t-0.025)];
+    const q1 = [pA[0]+(pB[0]-pA[0])*(t+0.025), pA[1]+(pB[1]-pA[1])*(t+0.025), pA[2]+(pB[2]-pA[2])*(t+0.025)];
+    limbTube(list, q0, q1, 0.155, 0.155, clipCol, 8);
+  }
+}
+
+function legoLatticePlank3D(list, pA, pB, halfW=0.34, col='#F8FAFC'){
+  legoClipStud(list, pA, '#CBD5E1');
+  legoClipStud(list, pB, '#CBD5E1');
+  const dx=pB[0]-pA[0], dy=pB[1]-pA[1], dz=pB[2]-pA[2];
+  const hLen = Math.hypot(dx, dy) || 1;
+  const nx = (-dy/hLen)*halfW, ny = (dx/hLen)*halfW;
+  const L0=[pA[0]+nx,pA[1]+ny,pA[2]], L1=[pB[0]+nx,pB[1]+ny,pB[2]];
+  const R0=[pA[0]-nx,pA[1]-ny,pA[2]], R1=[pB[0]-nx,pB[1]-ny,pB[2]];
+  limbTube(list, L0, L1, 0.075, 0.075, col, 6);
+  limbTube(list, R0, R1, 0.075, 0.075, shade(col, 0.92), 6);
+  const rungs = Math.max(4, Math.round(Math.hypot(dx,dy,dz)/0.55));
+  for (let i=1; i<rungs; i++){
+    const t = i/rungs;
+    const a = [L0[0]+dx*t, L0[1]+dy*t, L0[2]+dz*t];
+    const b = [R0[0]+dx*t, R0[1]+dy*t, R0[2]+dz*t];
+    limbTube(list, a, b, 0.055, 0.055, '#E2E8F0', 6);
+  }
+}
+
+function legoFlexTube3D(list, pA, pB, arcH=1.05, sideBow=0.0, col='#0D9488'){
+  legoClipStud(list, pA, '#334155');
+  legoClipStud(list, pB, '#334155');
+  const dx=pB[0]-pA[0], dy=pB[1]-pA[1];
+  const hLen = Math.hypot(dx, dy) || 1;
+  const nx = -dy/hLen, ny = dx/hLen;
+  const ctrl = [(pA[0]+pB[0])/2 + nx*sideBow, (pA[1]+pB[1])/2 + ny*sideBow, Math.max(pA[2],pB[2]) + arcH];
+  const segs = 12;
+  const bez = t => {
+    const u = 1 - t;
+    return [
+      u*u*pA[0] + 2*u*t*ctrl[0] + t*t*pB[0],
+      u*u*pA[1] + 2*u*t*ctrl[1] + t*t*pB[1],
+      u*u*pA[2] + 2*u*t*ctrl[2] + t*t*pB[2]
+    ];
+  };
+  for (let i=0; i<segs; i++){
+    const q0 = bez(i/segs), q1 = bez((i+1)/segs);
+    limbTube(list, q0, q1, 0.088, 0.088, i%2===0 ? col : shade(col, 0.86), 7);
+  }
+}
+
+function legoChain3D(list, pA, pB, sag=0.82, links=9, col='#4B5563'){
+  legoClipStud(list, pA, '#334155');
+  legoClipStud(list, pB, '#334155');
+  const dx=pB[0]-pA[0], dy=pB[1]-pA[1], dz=pB[2]-pA[2];
+  const hLen = Math.hypot(dx, dy) || 1;
+  const nx = -dy/hLen, ny = dx/hLen;
+  const ptAt = t => [
+    pA[0] + dx*t,
+    pA[1] + dy*t,
+    Math.max(0.24, pA[2] + dz*t - sag*4*t*(1-t))
+  ];
+  for (let i=0; i<links; i++){
+    const t0 = i/links, t1 = (i+1)/links, tm = (t0+t1)/2;
+    const A = ptAt(Math.max(0, t0 - 0.012)), B = ptAt(Math.min(1, t1 + 0.012)), M = ptAt(tm);
+    const even = (i % 2 === 0);
+    const offA = even ? [nx*0.18, ny*0.18, 0] : [0, 0, 0.18];
+    const offB = even ? [-nx*0.18, -ny*0.18, 0] : [0, 0, -0.18];
+    const M1 = [M[0]+offA[0], M[1]+offA[1], M[2]+offA[2]];
+    const M2 = [M[0]+offB[0], M[1]+offB[1], M[2]+offB[2]];
+    const cLink = even ? col : shade(col, 1.22);
+    limbTube(list, A, M1, 0.062, 0.062, cLink, 6);
+    limbTube(list, M1, B, 0.062, 0.062, cLink, 6);
+    limbTube(list, A, M2, 0.062, 0.062, shade(cLink, 0.82), 6);
+    limbTube(list, M2, B, 0.062, 0.062, shade(cLink, 0.82), 6);
+  }
+}
+
+function modelShared(kind){
+  const g=[];
+  box(g,-7.2,-5.4,0,14.4,10.8,.26,'#D8DEE6',{noStuds:true});
+  box(g,-2.1,-1.6,.26,1.0,2.4,1.62,'#CFC5AE');
+  box(g, 0.9,-1.6,.26,1.0,1.0,1.62,'#CFC5AE');
+  box(g, 1.0, 0.0,.26,0.9,0.8,0.78,'#B8AD95');
+  legoShark(g,-0.2,-0.35,.28);
+
+  box(g,-6.6,-4.6,.26,2.2,2.1,.28,'#9AA3AB');
+  uprightWheel(g,-5.65,-3.95,1.08);
+  box(g,-6.10,-3.25,.54,1.35,0.9,1.05,'#16A34A');
+  cyl(g,-5.42,-2.80,1.59,.32,.28,'#4ADE80');
+
+  box(g, 4.3,-4.4,.26,2.2,1.8,.28,'#9AA3AB',{noStuds:true});
+  box(g, 4.4,-4.15,.54,0.65,1.25,1.38,'#2C3A47');
+  box(g, 5.75,-4.15,.54,0.65,1.25,1.38,'#2C3A47');
+  polyCyl(g,5.40,-3.50,.95,1.52,.42,.42,'#F5C400',12);
+
+  box(g,-6.7,0.85,.26,0.95,1.2,.78,'#8B5E3C');
+  box(g,-5.4,0.85,.26,0.95,1.2,.78,'#F5C400');
+  box(g,-6.3,1.02,1.04,1.5,0.85,.34,'#D99B1E');
+  minifig(g,-5.55,1.45,1.38,'#D99B1E','y',{hair:'#6A4B32'});
+
+  legoRigidBar3D(g, [-4.75,-2.80,1.48], [-1.95,-1.20,1.92], '#94A3B8', '#334155');
+  legoRigidBar3D(g, [4.45,-3.50,1.48], [1.75,-1.15,1.92], '#64748B', '#334155');
+  legoFlexTube3D(g, [-4.75,1.40,1.24], [-2.05,0.10,2.05], 0.95, 0.35, '#D97706');
+
+  if (kind === 'triad_snap'){
+    box(g,-2.2,-1.7,1.88,4.2,2.7,.45,'#8B5E3C');
+    minifig(g,0.15,0.25,2.33,'#1F3A60','y',{hair:'#2B2E33'});
+    trophy(g,0.95,0.55,2.33);
+    minifig(g,0.15,3.45,.26,'#00897B','x',{hair:'#8D939B',hairStyle:'bun',hand:'wrench'});
+    flatWheel(g,1.35,3.55,.26);
+    box(g, 2.55,3.05,.26,1.0,1.1,.62,'#F5C400');
+    box(g,-3.4,3.15,.26,0.85,0.75,.80,'#B8573B');
+    box(g,-3.55,3.92,.26,1.25,0.24,1.40,'#5EEAD4',{op:0.55,noStuds:true});
+    legoChain3D(g, [0.95,0.55,2.95], [1.35,3.45,0.72], 0.55, 8, '#4B5563');
+    legoChain3D(g, [0.75,0.35,2.85], [-5.10,-2.80,1.62], 0.85, 10, '#4B5563');
+    legoLatticePlank3D(g, [1.10,3.10,0.55], [0.25,0.75,0.88], 0.34, '#F8FAFC');
+    return g;
+  }
+
+  // Repaired honest_model (Step 24)
+  box(g,-2.2,-1.7,1.88,1.25,2.7,.45,'#8B5E3C');
+  box(g, 0.85,-1.7,1.88,1.20,2.7,.45,'#8B5E3C');
+  box(g,-2.05,3.15,.26,4.1,1.4,.68,'#F5C400');
+  minifig(g,-0.25,3.78,.94,'#00897B','y',{hair:'#8D939B',hairStyle:'bun',hand:'wrench'});
+  uprightWheel(g,0.92,3.85,1.58);
+  legoLatticePlank3D(g, [0.35,3.15,0.96], [0.05,0.65,0.98], 0.36, '#F8FAFC');
+  box(g,-1.80,3.42,.94,.85,.80,.78,'#B8573B');
+  box(g,-1.65,3.50,1.72,.60,.60,.48,'#2DD4BF');
+  legoFlexTube3D(g, [-1.50,3.55,2.16], [-5.25,-2.80,1.70], 1.35, -0.85, '#0D9488');
+  legoFlexTube3D(g, [5.05,-3.30,1.55], [0.95,-0.35,2.32], 1.05, 0.35, '#D97706');
+  trophy(g,2.55,3.85,.26);
+  return g;
+}
+
+function primsToSvg(list, proj){
+  const sorted = list.map(it => ({ it, d: proj(it.c[0],it.c[1],it.c[2]).depth })).sort((a,b)=>a.d-b.d);
+  return sorted.map(({it})=>{
+    if (it.k==='f'){
+      const pts = it.pts.map(q=>{ const s=proj(q[0],q[1],q[2]); return `${s.sx.toFixed(1)},${s.sy.toFixed(1)}`; }).join(' ');
+      const sOp = it.op < 0.5 ? Math.max(0.18, it.op * 2.2) : 1;
+      return `<polygon points="${pts}" fill="${it.fill}" stroke="${it.stroke}" stroke-width="0.6" stroke-linejoin="round" fill-opacity="${it.op}" stroke-opacity="${sOp}"/>`;
+    } else if (it.k==='stud'){
+      const b=proj(it.cx,it.cy,it.z), t=proj(it.cx,it.cy,it.z+it.h), rPt=proj(it.cx+it.r,it.cy,it.z);
+      const rx=Math.max(1.3, Math.hypot(rPt.sx-b.sx,rPt.sy-b.sy)*1.02), ry=rx*0.56;
+      const body=`M ${(b.sx-rx).toFixed(1)},${b.sy.toFixed(1)} A ${rx.toFixed(1)},${ry.toFixed(1)} 0 0,0 ${(b.sx+rx).toFixed(1)},${b.sy.toFixed(1)} L ${(t.sx+rx).toFixed(1)},${t.sy.toFixed(1)} A ${rx.toFixed(1)},${ry.toFixed(1)} 0 0,1 ${(t.sx-rx).toFixed(1)},${t.sy.toFixed(1)} Z`;
+      const sOp = it.op < 0.5 ? Math.max(0.18, it.op * 2.2) : 1;
+      return `<path d="${body}" fill="${shade(it.col,.86)}" stroke="${shade(it.col,.58)}" stroke-width="0.5" fill-opacity="${it.op}" stroke-opacity="${sOp}"/>` +
+             `<ellipse cx="${t.sx.toFixed(1)}" cy="${t.sy.toFixed(1)}" rx="${rx.toFixed(1)}" ry="${ry.toFixed(1)}" fill="${shade(it.col,1.1)}" stroke="${shade(it.col,.62)}" stroke-width="0.5" fill-opacity="${it.op}" stroke-opacity="${sOp}"/>`;
+    } else {
+      const a=proj(it.p0[0],it.p0[1],it.p0[2]), b=proj(it.p1[0],it.p1[1],it.p1[2]);
+      return `<line x1="${a.sx.toFixed(1)}" y1="${a.sy.toFixed(1)}" x2="${b.sx.toFixed(1)}" y2="${b.sy.toFixed(1)}" stroke="${it.stroke}" stroke-width="${it.w}" stroke-linecap="round" opacity="${it.op}"/>`;
+    }
+  }).join('');
+}
+
+function clamp(v, lo, hi){ return Math.max(lo, Math.min(hi, v)); }
+function easeInOutCubic(t){ return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; }
+function easeOutQuart(t){ return 1 - Math.pow(1 - t, 4); }
+function lerp(a, b, t){ return a + (b - a) * t; }
+
+// ==================== PRE-RENDER STATIC 3D BASEPLATES ====================
+// Frame 1: Full-width centered larger model, sitting cleanly below the rule & marks
+const projF1 = makeProj(460, 366, 31.0, 0.58, 0.52);
+document.getElementById('f1-model-layer').innerHTML =
+  `<ellipse cx="460" cy="382" rx="284" ry="118" fill="#DCF0E3" fill-opacity="0.46" stroke="#A8D4B8" stroke-width="0.9" stroke-opacity="0.38"/>` +
+  primsToSvg(modelShared('honest_model'), projF1);
+
+// Frame 2: Kept 100% identical
+const projF2 = makeProj(442, 312, 29.2, 0.58, 0.52);
+document.getElementById('f2-model-layer').innerHTML =
+  `<ellipse cx="442" cy="326" rx="258" ry="110" fill="#DCE6F3" fill-opacity="0.44" stroke="#C6D4E6" stroke-width="0.9" stroke-opacity="0.35"/>` +
+  primsToSvg(modelShared('triad_snap'), projF2);
+
+// ==================== FRAME 1: THE BLIND REVEAL ====================
+const f1Overlay = document.getElementById('f1-overlay-layer');
+const f1ModelAnchor = projF1(0.20, 1.85, 1.02); // Central coaching bridge on the shared model
+
+function renderFrame1(u){
+  const centerX = 460;
+  const ruleY = 46;
+
+  // Six covered marks centered directly under the rule
+  const rowY = 92;
+  const startXs = [360, 400, 440, 480, 520, 560];
+
+  // Centered 1..7 line directly under the rule
+  const stepW = 54;
+  const lineX0 = centerX - 3 * stepW; // 298 .. 622
+  const lineY = 136;
+  const tickX = v => lineX0 + (v - 1) * stepW;
+
+  // Final landing positions for 4, 6, 6, 7, 7, 7
+  const targets = [
+    { x: tickX(4), y: lineY - 14 },
+    { x: tickX(6), y: lineY - 14 },
+    { x: tickX(6), y: lineY - 30 },
+    { x: tickX(7), y: lineY - 14 },
+    { x: tickX(7), y: lineY - 30 },
+    { x: tickX(7), y: lineY - 46 }
+  ];
+
+  const filledAt = [0, 0, 0, 0, 0.24, 0.38];
+  const liftT = easeOutQuart(clamp((u - 0.43) / 0.20, 0, 1));
+  const slideT = easeInOutCubic(clamp((u - 0.54) / 0.30, 0, 1));
+  const lineOp = clamp((u - 0.48) / 0.16, 0, 1);
+  const footOp = clamp((u - 0.82) / 0.16, 0, 1);
+
+  let waitText = 'Waiting for 2 more';
+  if (u >= 0.24 && u < 0.38) waitText = 'Waiting for 1 more';
+  const waitOp = u < 0.36 ? 1 : clamp(1 - (u - 0.36) / 0.10, 0, 1);
+
+  // Frame-2-style direct attachment tether from the rule/marks cluster straight to the shared model
+  const tetherTopY = lerp(142, 196, clamp((u - 0.45) / 0.42, 0, 1));
+  let svg = `
+    <line x1="${centerX}" y1="${tetherTopY.toFixed(1)}" x2="${f1ModelAnchor.sx.toFixed(1)}" y2="${f1ModelAnchor.sy.toFixed(1)}" stroke="#475569" stroke-width="1.2" opacity="0.72"/>
+    <circle cx="${centerX}" cy="${tetherTopY.toFixed(1)}" r="2.3" fill="#475569" opacity="0.75"/>
+    <circle cx="${f1ModelAnchor.sx.toFixed(1)}" cy="${f1ModelAnchor.sy.toFixed(1)}" r="3" fill="#475569"/>
+    <text x="${centerX}" y="${ruleY}" text-anchor="middle" font-family="Lora, Georgia, serif" font-style="italic" font-size="22" font-weight="500" fill="#2E1640">“Coach side by side, no late takeovers”</text>
+  `;
+
+  // Empty slot outlines (State A)
+  const slotOutlineOp = clamp(1 - liftT * 1.4, 0, 1);
+  if (slotOutlineOp > 0.01){
+    for (let i = 0; i < 6; i++){
+      if (u < filledAt[i]){
+        const sx = startXs[i];
+        svg += `<rect x="${(sx - 11).toFixed(1)}" y="${(rowY - 12).toFixed(1)}" width="22" height="24" rx="5" fill="#FFFFFF" fill-opacity="0.42" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="3 2.5" opacity="${slotOutlineOp.toFixed(2)}"/>`;
+      }
+    }
+  }
+
+  // 1..7 line
+  if (lineOp > 0.01){
+    svg += `<g opacity="${lineOp.toFixed(2)}">
+      <line x1="${lineX0}" y1="${lineY}" x2="${tickX(7)}" y2="${lineY}" stroke="#7C8796" stroke-width="1.5" stroke-linecap="round"/>`;
+    for (let v = 1; v <= 7; v++){
+      const tx = tickX(v);
+      svg += `
+        <line x1="${tx}" y1="${lineY - 4}" x2="${tx}" y2="${lineY + 4}" stroke="#7C8796" stroke-width="1.4" stroke-linecap="round"/>
+        <text x="${tx}" y="${lineY + 20}" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="13" font-weight="500" fill="#58616B">${v}</text>`;
+    }
+    svg += `</g>`;
+  }
+
+  // Six neutral marks sliding onto 4, 6, 6, 7, 7, 7
+  const markAppearOp = clamp((u - 0.38) / 0.08, 0, 1);
+  if (markAppearOp > 0.01){
+    for (let i = 0; i < 6; i++){
+      const mx = lerp(startXs[i], targets[i].x, slideT);
+      const my = lerp(rowY, targets[i].y, slideT);
+      svg += `<circle cx="${mx.toFixed(1)}" cy="${my.toFixed(1)}" r="5.8" fill="#2E3640" opacity="${markAppearOp.toFixed(2)}"/>`;
+    }
+  }
+
+  // Six small covers lifting off
+  const coverOp = clamp(1 - liftT, 0, 1);
+  if (coverOp > 0.01){
+    const liftDy = -22 * liftT;
+    for (let i = 0; i < 6; i++){
+      if (u >= filledAt[i]){
+        const popT = filledAt[i] === 0 ? 1 : clamp((u - filledAt[i]) / 0.07, 0, 1);
+        const cx = startXs[i];
+        const cy = rowY + liftDy - (1 - popT) * 6;
+        const op = coverOp * popT;
+        svg += `<g opacity="${op.toFixed(2)}">
+          <rect x="${(cx - 11).toFixed(1)}" y="${(cy - 12).toFixed(1)}" width="22" height="24" rx="5" fill="#CFD8E3" stroke="#526071" stroke-width="1.4"/>
+          <line x1="${(cx - 5.5).toFixed(1)}" y1="${(cy - 5).toFixed(1)}" x2="${(cx + 5.5).toFixed(1)}" y2="${(cy - 5).toFixed(1)}" stroke="#8B99AA" stroke-width="1.1" stroke-linecap="round"/>
+          <circle cx="${cx.toFixed(1)}" cy="${(cy + 3).toFixed(1)}" r="3.2" fill="#2E3640"/>
+        </g>`;
+      }
+    }
+  }
+
+  if (waitOp > 0.01){
+    svg += `<text x="${centerX}" y="${rowY + 36}" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="14.5" font-weight="500" fill="#58616B" opacity="${waitOp.toFixed(2)}">${waitText}</text>`;
+  }
+
+  if (footOp > 0.01){
+    svg += `<text x="${centerX}" y="${lineY + 50}" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="16" font-weight="500" fill="#181C20" opacity="${footOp.toFixed(2)}">One of us is not there yet.</text>`;
+  }
+
+  f1Overlay.innerHTML = svg;
+}
+
+// ==================== FRAME 2: DRIFT (UNCHANGED) ====================
+const f2Overlay = document.getElementById('f2-overlay-layer');
+
+const f2Pts = {
+  trophy: projF2(0.95, 0.55, 3.28),
+  marcus: projF2(-5.65, -3.75, 1.75),
+  jonas:  projF2(-5.55, 1.45, 3.70),
+  sofia:  projF2(-3.45, 3.55, 1.45),
+  tomas:  projF2(-0.20, -0.35, 0.95),
+  hannah: projF2(5.40, -3.50, 1.85)
+};
+
+function labelPillSvg(cx, cy, w, h, whoKey, meaning, opts={}){
+  const t = TEAM[whoKey];
+  const x = cx - w / 2;
+  const y = cy - h / 2;
+  const quiet = !!opts.quiet;
+  const fill = quiet ? '#FFFEFB' : t.bg;
+  const stroke = quiet ? '#CBD5E1' : t.col;
+  const sw = quiet ? 1.15 : 1.45;
+  const op = opts.opacity ?? (quiet ? 0.84 : 1);
+  const fontSz = quiet ? 12.2 : 13.4;
+  return `<g opacity="${op.toFixed(2)}">
+    <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w}" height="${h}" rx="7" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>
+    <text x="${cx.toFixed(1)}" y="${(cy + 4.4).toFixed(1)}" text-anchor="middle" font-size="${fontSz}">
+      <tspan font-family="Lora, Georgia, serif" font-style="italic" font-weight="600" fill="${t.col}">${t.name}:</tspan>
+      <tspan font-family="DM Sans, system-ui, sans-serif" font-weight="${quiet ? 500 : 600}" fill="${quiet ? '#475569' : '#181C20'}"> ${meaning}</tspan>
+    </text>
+  </g>`;
+}
+
+const STILL_LABELS = [
+  { key:'marcus', text:'stalled review',     cx:214, cy:152, w:158, anchor:f2Pts.marcus, ax:293, ay:156 },
+  { key:'jonas',  text:'keeping the peace',  cx:122, cy:216, w:170, anchor:f2Pts.jonas,  ax:207, ay:212 },
+  { key:'sofia',  text:'hidden rough draft', cx:146, cy:326, w:176, anchor:f2Pts.sofia,  ax:234, ay:320 },
+  { key:'tomas',  text:'open shark gap',     cx:640, cy:380, w:162, anchor:f2Pts.tomas,  ax:559, ay:374 },
+  { key:'hannah', text:'deadline vise',      cx:788, cy:256, w:154, anchor:f2Pts.hannah, ax:711, ay:256 }
+];
+
+function renderFrame2(u){
+  let svg = '';
+
+  for (const item of STILL_LABELS){
+    svg += `<line x1="${item.ax.toFixed(1)}" y1="${item.ay.toFixed(1)}" x2="${item.anchor.sx.toFixed(1)}" y2="${item.anchor.sy.toFixed(1)}" stroke="#94A3B8" stroke-width="1.05" opacity="0.55"/>`;
+    svg += `<circle cx="${item.anchor.sx.toFixed(1)}" cy="${item.anchor.sy.toFixed(1)}" r="2.3" fill="#64748B" opacity="0.65"/>`;
+    svg += labelPillSvg(item.cx, item.cy, item.w, 25, item.key, item.text, { quiet:true });
+  }
+
+  const hubX = 484;
+  const hubY = 92;
+  const marcusOp = clamp((u - 0.20) / 0.14, 0, 1);
+  const pullT = easeInOutCubic(clamp((u - 0.34) / 0.50, 0, 1));
+  const footOp = clamp((u - 0.78) / 0.18, 0, 1);
+
+  const claraW = 166, marcusW = 172, pillH = 29;
+  const claraCx = lerp(hubX, 336, pullT);
+  const marcusCx = lerp(hubX + 6, 632, pullT);
+
+  svg += `<line x1="${f2Pts.trophy.sx.toFixed(1)}" y1="${(f2Pts.trophy.sy - 2).toFixed(1)}" x2="${hubX}" y2="${hubY}" stroke="#475569" stroke-width="1.2" opacity="0.72"/>`;
+  svg += `<circle cx="${f2Pts.trophy.sx.toFixed(1)}" cy="${(f2Pts.trophy.sy - 2).toFixed(1)}" r="3" fill="#475569"/>`;
+
+  const claraRight = claraCx + claraW / 2;
+  const marcusLeft = marcusCx - marcusW / 2;
+  if (marcusLeft > claraRight + 1){
+    const lineW = lerp(1.75, 1.15, pullT);
+    svg += `<line x1="${claraRight.toFixed(1)}" y1="${hubY}" x2="${marcusLeft.toFixed(1)}" y2="${hubY}" stroke="#2E3640" stroke-width="${lineW.toFixed(2)}"/>`;
+    svg += `<circle cx="${hubX}" cy="${hubY}" r="2.5" fill="#475569"/>`;
+    svg += `<circle cx="${claraRight.toFixed(1)}" cy="${hubY}" r="2.3" fill="#3F6B38"/>`;
+    svg += `<circle cx="${marcusLeft.toFixed(1)}" cy="${hubY}" r="2.3" fill="#1E3A5F"/>`;
+  }
+
+  if (marcusOp > 0.01){
+    svg += labelPillSvg(marcusCx, hubY, marcusW, pillH, 'marcus', 'what saves us', { opacity: marcusOp });
+  }
+
+  svg += labelPillSvg(claraCx, hubY, claraW, pillH, 'clara', 'what stops us', { opacity: 1 });
+
+  if (footOp > 0.01){
+    svg += `<text x="460" y="476" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="16.5" font-weight="500" fill="#181C20" opacity="${footOp.toFixed(2)}">Same piece, two meanings.</text>`;
+  }
+
+  f2Overlay.innerHTML = svg;
+}
+
+// ==================== FRAME 3: THE BRAID ====================
+function greyPrimsBraid(list, alpha=0.28){
+  return list.map(it => ({
+    ...it,
+    fill: it.fill ? '#D5DCE6' : it.fill,
+    stroke: it.stroke ? '#94A3B8' : it.stroke,
+    col: '#CBD5E1',
+    op: alpha
+  }));
+}
+
+// Walkthrough miniature piece icons (Steps 6–10)
+function pieceIconSvg(id, x, y){
+  switch (id){
+    case 'C1':
+      return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
+        <rect x="-11" y="4" width="22" height="4.8" rx="1" fill="#334155"/>
+        <rect x="-5" y="-5" width="10" height="8" rx="1.5" fill="#F5C400" stroke="#A16207" stroke-width="0.9"/>
+        <rect x="-2" y="3" width="4" height="2" fill="#D97706"/>
+      </g>`;
+    case 'C2':
+      return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
+        <ellipse cx="0" cy="2" rx="9" ry="4.5" fill="#1E293B"/>
+        <ellipse cx="0" cy="1" rx="4.5" ry="2.2" fill="#CBD5E1"/>
+      </g>`;
+    case 'C3':
+      return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
+        <rect x="-8" y="-3" width="16" height="8" rx="1.2" fill="#F5C400" stroke="#B45309" stroke-width="0.8"/>
+        <path d="M -11,5 L -14,-3 L -8,0 Z" fill="#2E8B47"/>
+        <path d="M 11,5 L 14,-3 L 8,0 Z" fill="#2E8B47"/>
+      </g>`;
+    case 'M1':
+      return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
+        <circle cx="-5" cy="0" r="6.8" fill="#1E293B"/>
+        <circle cx="-5" cy="0" r="2.9" fill="#E2E8F0"/>
+        <rect x="4" y="-6" width="8.8" height="11" rx="1" fill="#16A34A"/>
+      </g>`;
+    case 'M2':
+      return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
+        <polygon points="-11,-4 11,-4 7,4 -8,4" fill="#8B5E3C"/>
+      </g>`;
+    case 'M3':
+      return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
+        <line x1="-7.5" y1="-5.5" x2="7.5" y2="5.5" stroke="#1E3A5F" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="-7.5" y1="5.5" x2="7.5" y2="-5.5" stroke="#1E3A5F" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="2.2" fill="#F5C400"/>
+      </g>`;
+    case 'T1':
+      return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
+        <rect x="-14" y="-5" width="6.5" height="10.5" fill="#8C969E"/>
+        <polygon points="-4,5.5 0,-5.5 4,5.5" fill="#2C5B78"/>
+        <rect x="7.5" y="-5" width="6.5" height="10.5" fill="#8C969E"/>
+      </g>`;
+    case 'T2':
+      return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
+        <rect x="-9" y="0" width="13.5" height="6.5" fill="#8B5E3C"/>
+        <rect x="-4" y="-6.5" width="13.5" height="6.5" fill="#F57C00"/>
+      </g>`;
+    case 'T3':
+      return `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)})">
+        <line x1="-4" y1="-8.5" x2="-1" y2="8" stroke="#64748B" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="2" y1="-8.5" x2="5" y2="8" stroke="#64748B" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="-3" y1="-3" x2="3" y2="-3" stroke="#64748B" stroke-width="1.4"/>
+        <line x1="-2" y1="3" x2="4" y2="3" stroke="#64748B" stroke-width="1.4"/>
+      </g>`;
+    default:
+      return '';
+  }
+}
+
+const BRAID_TEAM = {
+  marcus: { name:'Marcus', col:'#1E3A5F', bg:'#F0F5FA' },
+  clara:  { name:'Clara',  col:'#3F6B38', bg:'#F2F7F1' },
+  tomas:  { name:'Tomas',  col:'#B45309', bg:'#FEF6EC' }
+};
+const BRAID_BEAT_META = {
+  M1: { who:'marcus', num:'1', label:'Stuck wheel behind “green”', anchor3d:[-5.55, -3.35, 1.45] },
+  M2: { who:'marcus', num:'2', label:'Past near-sink fear',        anchor3d:[-5.60, -4.10, 0.70] },
+  M3: { who:'marcus', num:'3', label:'Drives throttle alone',      anchor3d:[ 0.15,  0.25, 3.60] },
+  T1: { who:'tomas',  num:'1', label:'Open shark shortcuts',       anchor3d:[-0.20, -0.35, 0.95] },
+  T2: { who:'tomas',  num:'2', label:'“Tiny tweaks” stack up',     anchor3d:[ 0.95, -0.80, 1.55] },
+  T3: { who:'tomas',  num:'3', label:'Midnight prop ladder',       anchor3d:[ 0.68,  1.92, 0.75] },
+  C1: { who:'clara',  num:'1', label:'3 a.m. swoop-in',            anchor3d:[ 0.95,  0.55, 2.95] },
+  C2: { who:'clara',  num:'2', label:'Deflated morning',           anchor3d:[ 1.15,  3.55, 0.65] },
+  C3: { who:'clara',  num:'3', label:'Guards rough drafts',        anchor3d:[ 3.00,  3.55, 0.70] }
+};
+
+const projF3Base = makeProj(460, 444, 16.8, 0.58, 0.52);
+
+function buildBraidBaseplateSvg(activeSet){
+  const hasActive = activeSet && activeSet.size > 0;
+  const baseAlpha = hasActive ? 0.22 : 0.34;
+  const prims = [];
+
+  const addGroup = (id, fn) => {
+    const tmp = [];
+    fn(tmp);
+    if (activeSet && activeSet.has(id)){
+      prims.push(...tmp);
+    } else {
+      prims.push(...greyPrimsBraid(tmp, baseAlpha));
+    }
+  };
+
+  // Baseplate slab & supporting periphery (Hannah, Jonas, Sofia)
+  addGroup('_bg', g => {
+    box(g,-7.2,-5.4,0,14.4,10.8,.26,'#D8DEE6',{noStuds:true});
+    box(g, 4.3,-4.4,.26,2.2,1.8,.28,'#9AA3AB',{noStuds:true});
+    box(g, 4.4,-4.15,.54,0.65,1.25,1.38,'#2C3A47');
+    box(g, 5.75,-4.15,.54,0.65,1.25,1.38,'#2C3A47');
+    polyCyl(g,5.40,-3.50,.95,1.52,.42,.42,'#F5C400',12);
+    box(g,-6.7,0.85,.26,0.95,1.2,.78,'#8B5E3C');
+    box(g,-5.4,0.85,.26,0.95,1.2,.78,'#F5C400');
+    box(g,-6.3,1.02,1.04,1.5,0.85,.34,'#D99B1E');
+    minifig(g,-5.55,1.45,1.38,'#D99B1E','y',{hair:'#6A4B32'});
+    box(g,-3.4,3.15,.26,0.85,0.75,.80,'#B8573B');
+    box(g,-3.55,3.92,.26,1.25,0.24,1.40,'#5EEAD4',{op:0.55,noStuds:true});
+    legoRigidBar3D(g, [4.45,-3.50,1.48], [1.75,-1.15,1.92], '#64748B', '#334155');
+    legoFlexTube3D(g, [-4.75,1.40,1.24], [-2.05,0.10,2.05], 0.95, 0.35, '#D97706');
+  });
+
+  // Nine individual story-beat pieces
+  addGroup('M1', g => {
+    uprightWheel(g,-5.65,-3.95,1.08);
+    box(g,-6.10,-3.25,.54,1.35,0.9,1.05,'#16A34A');
+    cyl(g,-5.42,-2.80,1.59,.32,.28,'#4ADE80');
+  });
+  addGroup('M2', g => {
+    box(g,-6.6,-4.6,.26,2.2,2.1,.28,'#8B5E3C');
+    legoRigidBar3D(g, [-4.75,-2.80,1.48], [-1.95,-1.20,1.92], '#8B5E3C', '#334155');
+  });
+  addGroup('M3', g => {
+    box(g,-2.2,-1.7,1.88,4.2,2.7,.45,'#8B5E3C');
+    minifig(g,0.15,0.25,2.33,'#1F3A60','y',{hair:'#2B2E33'});
+  });
+  addGroup('T1', g => {
+    legoShark(g,-0.2,-0.35,.28);
+  });
+  addGroup('T2', g => {
+    box(g,-2.1,-1.6,.26,1.0,2.4,1.62,'#CFC5AE');
+    box(g, 0.9,-1.6,.26,1.0,1.0,1.62,'#F57C00');
+    box(g, 1.0, 0.0,.26,0.9,0.8,0.78,'#B8AD95');
+  });
+  addGroup('T3', g => {
+    legoLatticePlank3D(g, [1.10,3.10,0.55], [0.25,0.75,0.88], 0.34, '#F8FAFC');
+  });
+  addGroup('C1', g => {
+    trophy(g,0.95,0.55,2.33);
+  });
+  addGroup('C2', g => {
+    minifig(g,0.15,3.45,.26,'#00897B','x',{hair:'#8D939B',hairStyle:'bun',hand:'wrench'});
+    flatWheel(g,1.35,3.55,.26);
+  });
+  addGroup('C3', g => {
+    box(g, 2.55,3.05,.26,1.0,1.1,.62,'#F5C400');
+  });
+
+  let halos = '';
+  if (hasActive){
+    for (const id of activeSet){
+      const meta = BRAID_BEAT_META[id];
+      if (!meta) continue;
+      const pt = projF3Base(meta.anchor3d[0], meta.anchor3d[1], meta.anchor3d[2]);
+      const col = BRAID_TEAM[meta.who].col;
+      halos += `<circle cx="${pt.sx.toFixed(1)}" cy="${pt.sy.toFixed(1)}" r="18" fill="${col}" fill-opacity="0.12" stroke="${col}" stroke-width="1.6" stroke-dasharray="3.5 2.5"/>`;
+    }
+  }
+
+  return `<ellipse cx="460" cy="454" rx="172" ry="64" fill="#E2E8F0" fill-opacity="0.45"/>` +
+         primsToSvg(prims, projF3Base) +
+         halos;
+}
+
+const braidConfirmed = { clara: true, marcus: true, tomas: true };
+let braidSelected = null; // null | 'M1'..'C3' | 'KNOT'
+let braidCurrentU = 1;
+let braidAnimPhaseConfirm = null; // null or { clara:bool, marcus:bool, tomas:bool } during Play
+
+function beatDotSvg(id, x, y, n, col, isSelected){
+  const ring = isSelected
+    ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="12.2" fill="none" stroke="${col}" stroke-width="1.8"/>`
+    : '';
+  return `<g data-braid-hit="${id}" style="cursor:pointer;">
+    <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="15" fill="transparent"/>
+    ${ring}
+    <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="7.8" fill="${col}" stroke="#FFFFFF" stroke-width="1.9"/>
+    <text x="${x.toFixed(1)}" y="${(y + 3.2).toFixed(1)}" text-anchor="middle" fill="#FFFFFF" font-family="DM Sans, system-ui, sans-serif" font-size="9.6" font-weight="700" pointer-events="none">${n}</text>
+  </g>`;
+}
+
+function storyConfirmChipSvg(whoKey, x, y, isChecked, op=1, inlineName=true, clickable=true){
+  const t = BRAID_TEAM[whoKey];
+  const boxFill = isChecked ? t.col : '#FFFFFF';
+  const boxStroke = isChecked ? t.col : '#94A3B8';
+  const pillFill = isChecked ? t.bg : '#FFFFFF';
+  const pillStroke = isChecked ? t.col : '#CBD5E1';
+  const txtCol = isChecked ? '#2E3640' : '#64748B';
+  const nameW = inlineName ? (t.name.length * 9.0 + 8) : 0;
+  const pillX = x + nameW;
+  const pillW = 104;
+  const attr = clickable
+    ? `data-braid-confirm="${whoKey}" style="cursor:pointer;"`
+    : `pointer-events="none"`;
+  return `<g ${attr} opacity="${op.toFixed(2)}">
+    ${inlineName ? `<text x="${x.toFixed(1)}" y="${(y + 4.5).toFixed(1)}" font-family="Lora, Georgia, serif" font-style="italic" font-size="15.2" font-weight="600" fill="${t.col}">${t.name}</text>` : ''}
+    <rect x="${pillX.toFixed(1)}" y="${(y - 10).toFixed(1)}" width="${pillW}" height="20" rx="5.5" fill="${pillFill}" stroke="${pillStroke}" stroke-width="1.1" stroke-opacity="${isChecked ? '0.65' : '0.9'}"/>
+    <rect x="${(pillX + 5.5).toFixed(1)}" y="${(y - 5.5).toFixed(1)}" width="11" height="11" rx="2.5" fill="${boxFill}" stroke="${boxStroke}" stroke-width="1.2"/>
+    ${isChecked ? `<path d="M ${(pillX + 8.0).toFixed(1)} ${(y + 0.2).toFixed(1)} L ${(pillX + 10.2).toFixed(1)} ${(y + 2.5).toFixed(1)} L ${(pillX + 14.2).toFixed(1)} ${(y - 2.4).toFixed(1)}" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>` : ''}
+    <text x="${(pillX + 21).toFixed(1)}" y="${(y + 3.6).toFixed(1)}" font-family="DM Sans, system-ui, sans-serif" font-size="10.6" font-weight="600" fill="${txtCol}">This is my story</text>
+  </g>`;
+}
+
+const f3Layer = document.getElementById('f3-layer');
+
+function renderFrame3(u){
+  braidCurrentU = u;
+  // Confirmation state (live toggleable, or animated during Play)
+  const conf = u > 0 ? { clara: true, marcus: true, tomas: true } : (braidAnimPhaseConfirm || braidConfirmed);
+
+  // Stage 1 (0.00 -> 0.54): Confirmed arcs merge onto one shared dashed baseline up through 3 a.m.
+  // Stage 2 (0.54 -> 0.88): The morning-after gap opens last — Marcus stays high, Clara plunges below baseline
+  // Stage 3 (0.82 -> 1.00): "Three stories, one week." settles in below
+  const rawMergeT = easeInOutCubic(clamp(u / 0.54, 0, 1));
+  const rawGapT   = easeInOutCubic(clamp((u - 0.54) / 0.34, 0, 1));
+
+  // Unconfirmed lines stay dashed and do not join the solid Braid!
+  const mJoin = conf.marcus ? rawMergeT : 0;
+  const tJoin = conf.tomas  ? rawMergeT : 0;
+  const cJoin = conf.clara  ? rawMergeT : 0;
+  const mGap  = conf.marcus ? rawGapT   : 0;
+  const cGap  = conf.clara  ? rawGapT   : 0;
+
+  const knotActive = conf.marcus && conf.clara;
+  const knotOp = knotActive ? clamp((u - 0.42) / 0.16, 0, 1) : 0;
+  const footOp = clamp((u - 0.82) / 0.16, 0, 1);
+  const baseplateOp = clamp((rawMergeT - 0.25) / 0.55, 0, 1);
+
+  const sharedBaseY = 200;
+  const baseClaraA  = 112, baseMarcusA = 266, baseTomasA = 420;
+  const baseClara   = lerp(baseClaraA,  sharedBaseY, cJoin);
+  const baseMarcus  = lerp(baseMarcusA, sharedBaseY, mJoin);
+  const baseTomas   = lerp(baseTomasA,  sharedBaseY, tJoin);
+
+  const colC = BRAID_TEAM.clara.col;   // #3F6B38
+  const colM = BRAID_TEAM.marcus.col;  // #1E3A5F
+  const colT = BRAID_TEAM.tomas.col;   // #B45309
+
+  // ---- Beat coordinates ----
+  // Marcus (1: Monday check-in, 2: mid-sprint fear, 3: 3 a.m. rescue + stays high across morning after)
+  const m1 = { x: lerp(272, 142, mJoin), y: lerp(baseMarcusA + 12, sharedBaseY + 14, mJoin) };
+  const m2 = { x: lerp(544, 342, mJoin), y: lerp(baseMarcusA + 32, sharedBaseY + 32, mJoin) };
+  const m3 = { x: lerp(806, 596, mJoin), y: lerp(baseMarcusA - 46, sharedBaseY - 64, mJoin) };
+  const mEndX = lerp(m3.x, 846, mGap);
+  const mEndY = lerp(m3.y, sharedBaseY - 62, mGap);
+
+  // Tomas (1: early build — right of Monday check-in, 2: mid-sprint top, 3: midnight studio ladder)
+  const t1 = { x: lerp(272, 220, tJoin), y: lerp(baseTomasA + 22, sharedBaseY + 22, tJoin) };
+  const t2 = { x: lerp(544, 366, tJoin), y: lerp(baseTomasA - 42, sharedBaseY - 50, tJoin) };
+  const t3 = { x: lerp(806, 504, tJoin), y: lerp(baseTomasA + 18, sharedBaseY + 28, tJoin) };
+
+  // Clara (in the week from Monday as a faint baseline thread, lifting into Beat 1 at 3 a.m., then plunging last)
+  const c1 = { x: lerp(272, 616, cJoin), y: lerp(baseClaraA - 36, sharedBaseY - 64, cJoin) };
+  const c2MidY = sharedBaseY - 46;
+  const c3MidY = sharedBaseY - 44;
+  const c2 = {
+    x: lerp(544, lerp(648, 732, cGap), cJoin),
+    y: lerp(baseClaraA + 36, lerp(c2MidY, sharedBaseY + 74, cGap), cJoin)
+  };
+  const c3 = {
+    x: lerp(806, lerp(676, 838, cGap), cJoin),
+    y: lerp(baseClaraA + 26, lerp(c3MidY, sharedBaseY + 58, cGap), cJoin)
+  };
+
+  const beatCoords = { M1:m1, M2:m2, M3:m3, T1:t1, T2:t2, T3:t3, C1:c1, C2:c2, C3:c3 };
+
+  // Determine highlighted baseplate pieces from tapped dot or knot
+  const activePieces = new Set();
+  if (braidSelected === 'KNOT'){
+    activePieces.add('M3');
+    activePieces.add('C1');
+  } else if (braidSelected && BRAID_BEAT_META[braidSelected]){
+    activePieces.add(braidSelected);
+  }
+
+  let svg = `<defs>
+    <linearGradient id="claraLeadGrad" gradientUnits="userSpaceOnUse" x1="142" y1="0" x2="616" y2="0">
+      <stop offset="0%" stop-color="${colC}" stop-opacity="0.26"/>
+      <stop offset="74%" stop-color="${colC}" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="${colC}" stop-opacity="1"/>
+    </linearGradient>
+  </defs>`;
+
+  // 0. Transparent background tap-catcher so tapping elsewhere closes details on demand
+  svg += `<rect x="0" y="0" width="920" height="560" fill="transparent" data-braid-bg="1"/>`;
+
+  // 1. Four crunch-week column headings + neutral plain-spoken captions (State B spine)
+  if (rawMergeT > 0.08){
+    const timeOp = clamp((rawMergeT - 0.08) / 0.72, 0, 1);
+    const cols = [
+      { x: 168, label: 'Monday check-in',    cap: 'A blocker stays hidden.' },
+      { x: 356, label: 'mid-sprint',         cap: 'Small fixes pile up.' },
+      { x: 568, label: 'midnight to 3 a.m.', cap: 'Marcus takes over.' },
+      { x: 786, label: 'the morning after',  cap: 'It ships. Clara steps back.' }
+    ];
+    const dividers = [260, 452, 680];
+    svg += `<g opacity="${timeOp.toFixed(2)}" pointer-events="none">`;
+    for (const dx of dividers){
+      svg += `<line x1="${dx}" y1="24" x2="${dx}" y2="316" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="2 5" opacity="0.72"/>`;
+    }
+    for (const c of cols){
+      svg += `<text x="${c.x}" y="35" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="13.6" font-weight="650" fill="#2E3640">${c.label}</text>`;
+      svg += `<text x="${c.x}" y="54" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="12.6" font-weight="450" fill="#58616B">${c.cap}</text>`;
+    }
+    svg += `</g>`;
+  }
+
+  // 2. Quiet shared LEGO baseplate nestled below the Braid (highlights matching piece on tap!)
+  if (baseplateOp > 0.02){
+    svg += `<g opacity="${baseplateOp.toFixed(2)}" pointer-events="none">${buildBraidBaseplateSvg(activePieces)}</g>`;
+  }
+
+  // 3. Dashed baselines + left-end "charged" / "drained" vertical axes
+  const drawLeftAxis = (xAxis, base, span, op) => {
+    const yTop = base - span, yBot = base + span;
+    return `<g opacity="${op.toFixed(2)}" pointer-events="none">
+      <line x1="${xAxis.toFixed(1)}" y1="${yTop.toFixed(1)}" x2="${xAxis.toFixed(1)}" y2="${yBot.toFixed(1)}" stroke="#CBD5E1" stroke-width="1.15"/>
+      <line x1="${(xAxis - 3).toFixed(1)}" y1="${yTop.toFixed(1)}" x2="${(xAxis + 3).toFixed(1)}" y2="${yTop.toFixed(1)}" stroke="#94A3B8" stroke-width="1.15"/>
+      <line x1="${(xAxis - 3).toFixed(1)}" y1="${yBot.toFixed(1)}" x2="${(xAxis + 3).toFixed(1)}" y2="${yBot.toFixed(1)}" stroke="#94A3B8" stroke-width="1.15"/>
+      <text x="${(xAxis - 7).toFixed(1)}" y="${(yTop + 4).toFixed(1)}" text-anchor="end" font-family="DM Sans, system-ui, sans-serif" font-size="11.6" font-weight="600" fill="#58616B">charged</text>
+      <text x="${(xAxis - 7).toFixed(1)}" y="${(yBot + 3.5).toFixed(1)}" text-anchor="end" font-family="DM Sans, system-ui, sans-serif" font-size="11.6" font-weight="600" fill="#58616B">drained</text>
+    </g>`;
+  };
+
+  // Shared axis when merged, individual track axes when separate
+  const xSharedAxis = lerp(188, 86, rawMergeT);
+  const lineRight = 878;
+  if (rawMergeT > 0.01){
+    svg += drawLeftAxis(xSharedAxis, sharedBaseY, lerp(36, 82, rawMergeT), rawMergeT);
+    svg += `<line x1="${xSharedAxis.toFixed(1)}" y1="${sharedBaseY}" x2="${lineRight}" y2="${sharedBaseY}" stroke="#B8C4D4" stroke-width="1.4" stroke-dasharray="5 3.5" opacity="${rawMergeT.toFixed(2)}"/>`;
+  }
+  for (const [who, bY, jT] of [['clara', baseClara, cJoin], ['marcus', baseMarcus, mJoin], ['tomas', baseTomas, tJoin]]){
+    if (jT < 0.99){
+      const op = 1 - jT;
+      const lx = lerp(188, 86, jT);
+      svg += drawLeftAxis(lx, bY, 36, op);
+      svg += `<line x1="${lx.toFixed(1)}" y1="${bY.toFixed(1)}" x2="${lineRight}" y2="${bY.toFixed(1)}" stroke="#B8C4D4" stroke-width="1.4" stroke-dasharray="5 3.5" opacity="${op.toFixed(2)}"/>`;
+    }
+  }
+
+  // 4. Soft morning-after gap wash between Marcus's high line and Clara's plunged line (opens last!)
+  const bothGap = Math.min(mGap, cGap);
+  if (bothGap > 0.05 && knotActive){
+    const washOp = (bothGap * 0.08).toFixed(3);
+    const gapPath = `M ${c1.x.toFixed(1)},${c1.y.toFixed(1)} L ${mEndX.toFixed(1)},${mEndY.toFixed(1)} L ${c3.x.toFixed(1)},${c3.y.toFixed(1)} C ${(c2.x + 44).toFixed(1)},${c3.y.toFixed(1)} ${(c2.x + 32).toFixed(1)},${c2.y.toFixed(1)} ${c2.x.toFixed(1)},${c2.y.toFixed(1)} C ${(c1.x + 44).toFixed(1)},${c2.y.toFixed(1)} ${(c1.x + 26).toFixed(1)},${c1.y.toFixed(1)} ${c1.x.toFixed(1)},${c1.y.toFixed(1)} Z`;
+    svg += `<path d="${gapPath}" fill="#3F6B38" fill-opacity="${washOp}" pointer-events="none"/>`;
+  }
+
+  // 5. Story Arc 3: Tomas (stepped polyline; stays dashed if unconfirmed)
+  const s1x = lerp(t1.x, t2.x, 0.32), s1y = lerp(t1.y, t2.y, 0.46);
+  const s2x = lerp(t1.x, t2.x, 0.50), s2y = s1y + 9;
+  const s3x = lerp(t1.x, t2.x, 0.74), s3y = lerp(t1.y, t2.y, 0.80);
+  const s4x = lerp(t1.x, t2.x, 0.86), s4y = s3y + 7;
+  const s5x = lerp(t2.x, t3.x, 0.54), s5y = lerp(t2.y, t3.y, 0.92);
+  const tomasPts = [
+    `${t1.x.toFixed(1)},${t1.y.toFixed(1)}`,
+    `${s1x.toFixed(1)},${s1y.toFixed(1)}`,
+    `${s2x.toFixed(1)},${s2y.toFixed(1)}`,
+    `${s3x.toFixed(1)},${s3y.toFixed(1)}`,
+    `${s4x.toFixed(1)},${s4y.toFixed(1)}`,
+    `${t2.x.toFixed(1)},${t2.y.toFixed(1)}`,
+    `${s5x.toFixed(1)},${s5y.toFixed(1)}`,
+    `${t3.x.toFixed(1)},${t3.y.toFixed(1)}`
+  ].join(' ');
+  const tDash = conf.tomas ? '' : ' stroke-dasharray="7 5"';
+  svg += `<polyline points="${tomasPts}" fill="none" stroke="${colT}" stroke-width="2.6"${tDash} stroke-linejoin="round" stroke-linecap="round" pointer-events="none"/>`;
+
+  // 6. Story Arc 2: Marcus (smooth cubic curve; stays dashed if unconfirmed)
+  const marcusTail = mGap > 0.01 ? ` L ${mEndX.toFixed(1)},${mEndY.toFixed(1)}` : '';
+  const marcusPath = `M ${m1.x.toFixed(1)},${m1.y.toFixed(1)} C ${(m1.x + (m2.x - m1.x)*0.45).toFixed(1)},${m1.y.toFixed(1)} ${(m2.x - (m2.x - m1.x)*0.38).toFixed(1)},${m2.y.toFixed(1)} ${m2.x.toFixed(1)},${m2.y.toFixed(1)} C ${(m2.x + (m3.x - m2.x)*0.42).toFixed(1)},${m2.y.toFixed(1)} ${(m3.x - (m3.x - m2.x)*0.36).toFixed(1)},${m3.y.toFixed(1)} ${m3.x.toFixed(1)},${m3.y.toFixed(1)}${marcusTail}`;
+  const mDash = conf.marcus ? '' : ' stroke-dasharray="7 5"';
+  svg += `<path d="${marcusPath}" fill="none" stroke="${colM}" stroke-width="2.7"${mDash} stroke-linecap="round" pointer-events="none"/>`;
+
+  // 7. Story Arc 1: Clara (comes in along baseline from Monday when joined; stays dashed if unconfirmed)
+  const cDash = conf.clara ? '' : ' stroke-dasharray="7 5"';
+  if (cJoin > 0.04){
+    const cLeadX0 = lerp(c1.x, 142, cJoin);
+    const cLiftX  = lerp(c1.x, 496, cJoin);
+    const claraLeadPath = `M ${cLeadX0.toFixed(1)},${baseClara.toFixed(1)} L ${cLiftX.toFixed(1)},${baseClara.toFixed(1)} C ${(cLiftX + (c1.x - cLiftX)*0.52).toFixed(1)},${baseClara.toFixed(1)} ${(c1.x - (c1.x - cLiftX)*0.34).toFixed(1)},${c1.y.toFixed(1)} ${c1.x.toFixed(1)},${c1.y.toFixed(1)}`;
+    svg += `<path d="${claraLeadPath}" fill="none" stroke="url(#claraLeadGrad)" stroke-width="2.4"${cDash} stroke-linecap="round" opacity="${cJoin.toFixed(2)}" pointer-events="none"/>`;
+  }
+  const showPostClara = (1 - cJoin) > 0.02 || cGap > 0.01;
+  if (showPostClara){
+    const claraPost = `M ${c1.x.toFixed(1)},${c1.y.toFixed(1)} C ${(c1.x + (c2.x - c1.x)*0.40).toFixed(1)},${c1.y.toFixed(1)} ${(c2.x - (c2.x - c1.x)*0.38).toFixed(1)},${c2.y.toFixed(1)} ${c2.x.toFixed(1)},${c2.y.toFixed(1)} C ${(c2.x + (c3.x - c2.x)*0.45).toFixed(1)},${c2.y.toFixed(1)} ${(c3.x - (c3.x - c2.x)*0.35).toFixed(1)},${c3.y.toFixed(1)} ${c3.x.toFixed(1)},${c3.y.toFixed(1)}`;
+    svg += `<path d="${claraPost}" fill="none" stroke="${colC}" stroke-width="2.7"${cDash} stroke-linecap="round" pointer-events="none"/>`;
+  }
+
+  // 8. State A ONLY: keep original beat labels and brick icons (fading cleanly out as lines join State B!)
+  const stateALabelGroup = (joinT, items) => {
+    const op = clamp(1 - joinT * 1.8, 0, 1);
+    if (op <= 0.01) return '';
+    let g = `<g opacity="${op.toFixed(2)}" pointer-events="none">`;
+    for (const it of items){
+      g += pieceIconSvg(it.id, it.pt.x + it.ix, it.pt.y + it.iy);
+      g += `<text x="${it.pt.x.toFixed(1)}" y="${(it.pt.y + it.ly).toFixed(1)}" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="11.2" font-weight="600" fill="${it.col}">${it.text}</text>`;
+    }
+    g += `</g>`;
+    return g;
+  };
+
+  svg += stateALabelGroup(cJoin, [
+    { id:'C1', pt:c1, ix:0,  iy:-18, ly:23, col:colC, text:'3 a.m. swoop-in' },
+    { id:'C2', pt:c2, ix:22, iy:-3,  ly:23, col:colC, text:'Deflated morning' },
+    { id:'C3', pt:c3, ix:23, iy:-2,  ly:23, col:colC, text:'Guards rough drafts' }
+  ]);
+  svg += stateALabelGroup(mJoin, [
+    { id:'M1', pt:m1, ix:0,  iy:-19, ly:23, col:colM, text:'Stuck wheel behind “green”' },
+    { id:'M2', pt:m2, ix:0,  iy:-17, ly:23, col:colM, text:'Past near-sink fear' },
+    { id:'M3', pt:m3, ix:22, iy:-2,  ly:23, col:colM, text:'Drives throttle alone' }
+  ]);
+  svg += stateALabelGroup(tJoin, [
+    { id:'T1', pt:t1, ix:0,  iy:-18, ly:23, col:colT, text:'Open shark shortcuts' },
+    { id:'T2', pt:t2, ix:22, iy:-8,  ly:-19, col:colT, text:'“Tiny tweaks” stack up' },
+    { id:'T3', pt:t3, ix:20, iy:-4,  ly:23, col:colT, text:'Midnight prop ladder' }
+  ]);
+
+  // 9. Single knot at 3 a.m. (visual ring drawn behind dots; full-ring hit target placed on top of dots below!)
+  const k2x = (m3.x + c1.x) / 2, k2y = (m3.y + c1.y) / 2;
+  if (knotOp > 0.01){
+    const kSel = (braidSelected === 'KNOT');
+    svg += `<g opacity="${knotOp.toFixed(2)}" pointer-events="none">
+      <ellipse cx="${k2x.toFixed(1)}" cy="${k2y.toFixed(1)}" rx="23" ry="15.5" fill="#FFFEFB" fill-opacity="${kSel ? '0.9' : '0.58'}" stroke="#2E1640" stroke-width="${kSel ? '2.4' : '1.85'}"/>
+      <ellipse cx="${k2x.toFixed(1)}" cy="${k2y.toFixed(1)}" rx="27.5" ry="19" fill="none" stroke="#2E1640" stroke-width="${kSel ? '1.3' : '0.9'}" stroke-opacity="${kSel ? '0.65' : '0.38'}"/>
+    </g>`;
+  }
+
+  // 10. Small numbered dots at each beat (tappable for details on demand!)
+  svg += beatDotSvg('T1', t1.x, t1.y, '1', colT, braidSelected === 'T1');
+  svg += beatDotSvg('T2', t2.x, t2.y, '2', colT, braidSelected === 'T2');
+  svg += beatDotSvg('T3', t3.x, t3.y, '3', colT, braidSelected === 'T3');
+
+  svg += beatDotSvg('M1', m1.x, m1.y, '1', colM, braidSelected === 'M1');
+  svg += beatDotSvg('M2', m2.x, m2.y, '2', colM, braidSelected === 'M2');
+  svg += beatDotSvg('M3', m3.x, m3.y, '3', colM, braidSelected === 'M3');
+
+  svg += beatDotSvg('C1', c1.x, c1.y, '1', colC, braidSelected === 'C1');
+  const postClaraAlpha = lerp(1, cGap, cJoin);
+  if (postClaraAlpha > 0.02){
+    svg += `<g opacity="${postClaraAlpha.toFixed(2)}">
+      ${beatDotSvg('C2', c2.x, c2.y, '2', colC, braidSelected === 'C2')}
+      ${beatDotSvg('C3', c3.x, c3.y, '3', colC, braidSelected === 'C3')}
+    </g>`;
+  }
+
+  // Topmost hit zone covering the entire 3 a.m. knot ring (so tapping anywhere inside the ring, including M3 or C1, shows both beats!)
+  if (knotOp > 0.5){
+    svg += `<ellipse cx="${k2x.toFixed(1)}" cy="${k2y.toFixed(1)}" rx="29" ry="20" fill="transparent" data-braid-hit="KNOT" style="cursor:pointer;"/>`;
+  }
+
+  // 11. Three names + small "This is my story" check beside each name
+  // In State A (left margin) -> cross-fades to each line's position in State B
+  const canClickConfirm = (u === 0 && !braidAnimPhaseConfirm);
+  const renderNameCheck = (whoKey, joinT, gapVal, baseAY, bPosX, bPosY) => {
+    const isChecked = conf[whoKey];
+    const leftOp = clamp(1 - joinT * 1.6, 0, 1);
+    let out = '';
+    if (leftOp > 0.01){
+      const t = BRAID_TEAM[whoKey];
+      out += `<g opacity="${leftOp.toFixed(2)}">
+        <text x="18" y="${(baseAY - 4).toFixed(1)}" font-family="Lora, Georgia, serif" font-style="italic" font-size="16" font-weight="600" fill="${t.col}">${t.name}</text>
+        ${storyConfirmChipSvg(whoKey, 18, baseAY + 14, isChecked, 1, false, canClickConfirm)}
+      </g>`;
+    }
+    const rightTrigger = (whoKey === 'tomas') ? joinT : Math.min(joinT, 0.35 + gapVal * 0.65);
+    const rightOp = clamp((rightTrigger - 0.45) / 0.45, 0, 1);
+    if (rightOp > 0.01){
+      // State B: always ticked and NOT clickable
+      out += storyConfirmChipSvg(whoKey, bPosX, bPosY, true, rightOp, true, false);
+    }
+    return out;
+  };
+
+  svg += renderNameCheck('clara',  cJoin, cGap, baseClaraA,  726, 300);
+  svg += renderNameCheck('marcus', mJoin, mGap, baseMarcusA, 718, 108);
+  svg += renderNameCheck('tomas',  tJoin, 1,    baseTomasA,  356, 258); /* moved 90 left so the knot's pointer line clears it */
+
+  // 12. Details on demand popover + fine thread down to highlighted piece on baseplate
+  if (braidSelected){
+    if (braidSelected === 'KNOT' && knotOp > 0.2){
+      const mPt3d = projF3Base(...BRAID_BEAT_META.M3.anchor3d);
+      const cPt3d = projF3Base(...BRAID_BEAT_META.C1.anchor3d);
+      if (baseplateOp > 0.2){
+        svg += `<line x1="${k2x.toFixed(1)}" y1="${(k2y + 18).toFixed(1)}" x2="${((mPt3d.sx + cPt3d.sx)/2).toFixed(1)}" y2="${((mPt3d.sy + cPt3d.sy)/2 - 14).toFixed(1)}" stroke="#2E1640" stroke-width="1.15" stroke-dasharray="3 3" opacity="0.55" pointer-events="none"/>`;
+      }
+      // Positioned cleanly to the upper-left of the 3 a.m. knot so it never covers "Marcus" on the right
+      const cardW = 242, cardH = 62;
+      const cardX = clamp(k2x - cardW - 40, 20, 900 - cardW);
+      const cardY = 68;
+      svg += `<g pointer-events="none">
+        <line x1="${(cardX + cardW).toFixed(1)}" y1="${(cardY + 46).toFixed(1)}" x2="${(k2x - 27).toFixed(1)}" y2="${(k2y - 4).toFixed(1)}" stroke="#2E1640" stroke-width="1.2" opacity="0.65"/>
+        <rect x="${cardX.toFixed(1)}" y="${cardY.toFixed(1)}" width="${cardW}" height="${cardH}" rx="9" fill="#FFFEFB" stroke="#2E1640" stroke-width="1.4"/>
+        ${pieceIconSvg('M3', cardX + 20, cardY + 18)}
+        <text x="${(cardX + 38).toFixed(1)}" y="${(cardY + 22).toFixed(1)}" font-size="12">
+          <tspan font-family="Lora, Georgia, serif" font-style="italic" font-weight="600" fill="${colM}">Marcus 3:</tspan>
+          <tspan font-family="DM Sans, system-ui, sans-serif" font-weight="600" fill="#181C20"> Drives throttle alone</tspan>
+        </text>
+        ${pieceIconSvg('C1', cardX + 20, cardY + 44)}
+        <text x="${(cardX + 38).toFixed(1)}" y="${(cardY + 48).toFixed(1)}" font-size="12">
+          <tspan font-family="Lora, Georgia, serif" font-style="italic" font-weight="600" fill="${colC}">Clara 1:</tspan>
+          <tspan font-family="DM Sans, system-ui, sans-serif" font-weight="600" fill="#181C20"> 3 a.m. swoop-in</tspan>
+        </text>
+      </g>`;
+    } else if (BRAID_BEAT_META[braidSelected]){
+      const meta = BRAID_BEAT_META[braidSelected];
+      const pt = beatCoords[braidSelected];
+      const t = BRAID_TEAM[meta.who];
+      const p3d = projF3Base(...meta.anchor3d);
+      if (baseplateOp > 0.2){
+        svg += `<line x1="${pt.x.toFixed(1)}" y1="${(pt.y + 10).toFixed(1)}" x2="${p3d.sx.toFixed(1)}" y2="${(p3d.sy - 14).toFixed(1)}" stroke="${t.col}" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.62" pointer-events="none"/>`;
+      }
+      const cardW = Math.max(204, meta.label.length * 6.8 + 78);
+      const cardH = 34;
+      const cardX = clamp(pt.x - cardW / 2, 18, 902 - cardW);
+      const cardY = pt.y > 165 ? (pt.y - cardH - 16) : (pt.y + 16);
+      svg += `<g pointer-events="none">
+        <rect x="${cardX.toFixed(1)}" y="${cardY.toFixed(1)}" width="${cardW.toFixed(1)}" height="${cardH}" rx="8" fill="#FFFEFB" stroke="${t.col}" stroke-width="1.4"/>
+        ${pieceIconSvg(braidSelected, cardX + 21, cardY + 17)}
+        <text x="${(cardX + 40).toFixed(1)}" y="${(cardY + 21).toFixed(1)}" font-size="12.2">
+          <tspan font-family="Lora, Georgia, serif" font-style="italic" font-weight="600" fill="${t.col}">${t.name} ${meta.num}:</tspan>
+          <tspan font-family="DM Sans, system-ui, sans-serif" font-weight="600" fill="#181C20"> ${meta.label}</tspan>
+        </text>
+      </g>`;
+    }
+  }
+
+  // 13. Closing plain text line
+  if (footOp > 0.01){
+    svg += `<text x="460" y="542" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="16.5" font-weight="500" fill="#181C20" opacity="${footOp.toFixed(2)}" pointer-events="none">Three stories, one week.</text>`;
+  }
+
+  f3Layer.innerHTML = svg;
+}
+
+// Event delegation on Frame 3 for details-on-demand (dots & 3 a.m. knot) and "This is my story" confirmation checks
+document.getElementById('svg-f3').addEventListener('click', e => {
+  const confirmEl = e.target.closest('[data-braid-confirm]');
+  if (confirmEl && braidCurrentU === 0 && !braidAnimPhaseConfirm){
+    const who = confirmEl.getAttribute('data-braid-confirm');
+    braidAnimPhaseConfirm = null;
+    braidConfirmed[who] = !braidConfirmed[who];
+    if (!braidConfirmed[who] && braidSelected === 'KNOT' && (who === 'marcus' || who === 'clara')){
+      braidSelected = null;
+    }
+    renderFrame3(braidCurrentU);
+    return;
+  }
+  const hitEl = e.target.closest('[data-braid-hit]');
+  if (hitEl){
+    const id = hitEl.getAttribute('data-braid-hit');
+    braidSelected = (braidSelected === id) ? null : id;
+    renderFrame3(braidCurrentU);
+    return;
+  }
+  if (braidSelected !== null){
+    braidSelected = null;
+    renderFrame3(braidCurrentU);
+  }
+});
+
+// ==================== ANIMATION & STILL CONTROLS ====================
+function makePlayer(opts){
+  let raf = null;
+  const playBtn = document.getElementById(opts.playId);
+  const btnA = document.getElementById(opts.stateAId);
+  const btnB = document.getElementById(opts.stateBId);
+  const labelIdle = opts.playLabel || '▶ Play';
+  const labelReplay = opts.replayLabel || '↻ Replay';
+
+  function stop(){
+    if (raf){ cancelAnimationFrame(raf); raf = null; }
+    playBtn.classList.remove('is-playing');
+    playBtn.textContent = labelIdle;
+  }
+
+  function setStill(which){
+    stop();
+    btnA.classList.toggle('is-active', which === 'A');
+    btnB.classList.toggle('is-active', which === 'B');
+    opts.render(which === 'A' ? 0 : 1);
+  }
+
+  function play(){
+    if (raf){ stop(); return; }
+    btnA.classList.remove('is-active');
+    btnB.classList.remove('is-active');
+    playBtn.classList.add('is-playing');
+    playBtn.textContent = '■ Playing…';
+    opts.render(0);
+
+    const holdStartMs = opts.holdMs ?? 520;
+    const durationMs = opts.durationMs ?? 3100;
+    const t0 = performance.now();
+
+    function tick(now){
+      const elapsed = now - t0;
+      if (elapsed < holdStartMs){
+        opts.render(0);
+        raf = requestAnimationFrame(tick);
+        return;
+      }
+      const u = clamp((elapsed - holdStartMs) / durationMs, 0, 1);
+      opts.render(u);
+      if (u < 1){
+        raf = requestAnimationFrame(tick);
+      } else {
+        raf = null;
+        playBtn.classList.remove('is-playing');
+        playBtn.textContent = labelReplay;
+        btnB.classList.add('is-active');
+      }
+    }
+    raf = requestAnimationFrame(tick);
+  }
+
+  playBtn.addEventListener('click', play);
+  btnA.addEventListener('click', () => setStill('A'));
+  btnB.addEventListener('click', () => setStill('B'));
+
+  // Hold cleanly as final still picture on initial load
+  opts.render(1);
+}
+
+makePlayer({
+  playId: 'f1-play',
+  stateAId: 'f1-stateA',
+  stateBId: 'f1-stateB',
+  render: renderFrame1
+});
+
+makePlayer({
+  playId: 'f2-play',
+  stateAId: 'f2-stateA',
+  stateBId: 'f2-stateB',
+  render: renderFrame2
+});
+
+(function initFrame3Player(){
+  let raf = null;
+  const playBtn = document.getElementById('f3-play');
+  const btnA = document.getElementById('f3-stateA');
+  const btnB = document.getElementById('f3-stateB');
+
+  function stop(){
+    if (raf){ cancelAnimationFrame(raf); raf = null; }
+    braidAnimPhaseConfirm = null;
+    playBtn.classList.remove('is-playing');
+    playBtn.textContent = '▶ Play';
+  }
+
+  btnA.addEventListener('click', () => {
+    stop();
+    braidSelected = null;
+    // In State A still, leave Clara unconfirmed (dashed) alongside confirmed Marcus & Tomas so the confirmation rule is visible at a glance
+    braidConfirmed.marcus = true;
+    braidConfirmed.tomas = true;
+    braidConfirmed.clara = false;
+    btnA.classList.add('is-active');
+    btnB.classList.remove('is-active');
+    renderFrame3(0);
+  });
+
+  btnB.addEventListener('click', () => {
+    stop();
+    braidSelected = null;
+    braidConfirmed.marcus = true;
+    braidConfirmed.tomas = true;
+    braidConfirmed.clara = true;
+    btnA.classList.remove('is-active');
+    btnB.classList.add('is-active');
+    renderFrame3(1);
+  });
+
+  playBtn.addEventListener('click', () => {
+    if (raf){ stop(); return; }
+    braidSelected = null;
+    braidConfirmed.marcus = true;
+    braidConfirmed.tomas = true;
+    braidConfirmed.clara = true;
+    btnA.classList.remove('is-active');
+    btnB.classList.remove('is-active');
+    playBtn.classList.add('is-playing');
+    playBtn.textContent = '■ Playing…';
+
+    const confirmPhaseMs = 850;
+    const braidDurationMs = 3150;
+    const t0 = performance.now();
+
+    function tick(now){
+      const elapsed = now - t0;
+      if (elapsed < confirmPhaseMs){
+        // Each storyteller confirms "This is my story", turning their dashed draft solid before joining the Braid
+        braidAnimPhaseConfirm = {
+          marcus: elapsed >= 180,
+          tomas:  elapsed >= 420,
+          clara:  elapsed >= 660
+        };
+        renderFrame3(0);
+        raf = requestAnimationFrame(tick);
+        return;
+      }
+      braidAnimPhaseConfirm = null;
+      const u = clamp((elapsed - confirmPhaseMs) / braidDurationMs, 0, 1);
+      renderFrame3(u);
+      if (u < 1){
+        raf = requestAnimationFrame(tick);
+      } else {
+        raf = null;
+        playBtn.classList.remove('is-playing');
+        playBtn.textContent = '↻ Replay';
+        btnB.classList.add('is-active');
+      }
+    }
+    raf = requestAnimationFrame(tick);
+  });
+
+  // Initial load: State B still, all three confirmed
+  renderFrame3(1);
+})();
+
+// View filter tabs (All / Frame 1 / Frame 2 / Frame 3)
+document.querySelectorAll('.view-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.view-tab').forEach(t => t.classList.remove('is-active'));
+    tab.classList.add('is-active');
+    const v = tab.dataset.view;
+    document.getElementById('block-f1').classList.toggle('is-hidden', v !== 'all' && v !== 'f1');
+    document.getElementById('block-f2').classList.toggle('is-hidden', v !== 'all' && v !== 'f2');
+    document.getElementById('block-f3').classList.toggle('is-hidden', v !== 'all' && v !== 'f3');
+  });
+});
+</script>
+
+<script>
+// Play each frame once, the first time it scrolls into view (skipped when the visitor asks for reduced motion).
+(function(){
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (e.isIntersecting && e.intersectionRatio >= 0.6){
+        io.unobserve(e.target);
+        var b = e.target.querySelector('.ctrl-btn.play');
+        if (b) setTimeout(function(){ b.click(); }, 400);
+      }
+    });
+  }, {threshold:[0.6]});
+  document.querySelectorAll('.film-block').forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
